@@ -1,0 +1,287 @@
+TimeGenerated,AccountUPN,AccountDisplayName,AccountObjectId,Department,JobTitle,City,Country,AssignedRoles,IsMFARegistered,IsAccountEnabled,IsServiceAccount
+2026-11-30T23:00:00Z,kieran.walker@corranfreight.example,Kieran Walker,5fba8d2c-e57e-32b2-6ab2-a953c7e34024,IT,Service Desk Analyst,Leeds,GB,"[""Authentication Administrator""]",True,True,False
+2026-11-30T23:00:00Z,priya.shaw@corranfreight.example,Priya Shaw,c53aa3e1-cbc9-9e98-70cb-9209a1af5ba6,IT,IT Director,Leeds,GB,"[""Global Administrator (eligible)""]",True,True,False
+2026-11-30T23:00:00Z,amira.owusu@corranfreight.example,Amira Owusu,b84b1711-ca1f-09da-b732-70ff80966e2b,Finance,Payroll Manager,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,chen.wong@corranfreight.example,Chen Wong,af73a1f5-9ac0-6a20-b9e7-81dac3abcede,Executive,Chief Financial Officer,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,sofia.boyd@corranfreight.example,Sofia Boyd,cb22bd3a-2b7e-0d7f-e1d6-eee68f82c7d2,Sales,Senior Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,kofi.lindsay@corranfreight.example,Kofi Lindsay,c950f7ea-10bc-93d6-6fcd-8f28c11ffa49,IT,Cloud Engineer,Aberdeen,GB,"[""Cloud Application Administrator (eligible)""]",True,True,False
+2026-11-30T23:00:00Z,morag.hunter@corranfreight.example,Morag Hunter,58e2b0cf-9bb3-ace2-d63a-ac7d7de4b47a,IT,Identity Administrator,Leeds,GB,"[""User Administrator (eligible)"",""Privileged Role Administrator (eligible)""]",True,True,False
+2026-11-30T23:00:00Z,joel.ferguson@corranfreight.example,Joel Ferguson,bbba4973-be53-6252-6632-10e97cf22876,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,erin.gray@corranfreight.example,Erin Gray,c45e9d49-8024-913d-bef6-82b4bcf44fe0,Customer Service,Customer Service Advisor,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,luca.simpson@corranfreight.example,Luca Simpson,1119227a-611a-8422-1b05-f3e0534e8c47,Sales,Account Manager,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ewan.mensah@corranfreight.example,Ewan Mensah,8a0dac17-092b-6ad6-3c54-bf878f93a39f,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,megan.reid@corranfreight.example,Megan Reid,98826fab-ccf4-c124-5449-531ceb19e5b1,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ivy.scott@corranfreight.example,Ivy Scott,2067a65f-6654-0161-2e40-aa85d69ed266,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,chen.kennedy@corranfreight.example,Chen Kennedy,f9a831f2-c978-a930-2b31-d7a84562dbe3,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,theo.mensah@corranfreight.example,Theo Mensah,d3abea89-40cc-e398-0b90-90ad6ab13090,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,kofi.novak@corranfreight.example,Kofi Novak,d1bfa8b2-d127-ba7a-0de6-c2d9d2f844a1,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,freya.robertson@corranfreight.example,Freya Robertson,6c30d118-cf9d-d682-2eee-676f28ab444f,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,mia.walker@corranfreight.example,Mia Walker,5a0d96a5-d997-0ee3-7614-531800777447,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,beth.scott@corranfreight.example,Beth Scott,7060ab26-6cda-23c7-e3b4-8ccf0db48021,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,leo.simpson@corranfreight.example,Leo Simpson,ea5b0d20-16c8-f52a-a59c-d0cce44d19c1,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,ines.kerr@corranfreight.example,Ines Kerr,264b822e-60dc-f5b0-5105-7fecd6aac715,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,leo.macdonald@corranfreight.example,Leo MacDonald,107112f0-0e27-e250-48b7-17c30f0e13aa,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,hannah.young@corranfreight.example,Hannah Young,687c1cb9-c968-048a-f42c-9a041f865d47,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,alfie.reid@corranfreight.example,Alfie Reid,46194559-daa5-5b2c-f4b1-aabe3d076f53,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,theo.young@corranfreight.example,Theo Young,dbb38263-ad4c-be81-05fe-e91972deb9c9,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,leah.owusu@corranfreight.example,Leah Owusu,21053278-ecf3-33eb-13c6-0ec2e41a2f94,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,leo.young@corranfreight.example,Leo Young,cac625f1-6bb2-2c6f-aa27-e4cf65e02080,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ryan.scott@corranfreight.example,Ryan Scott,ba9a7d75-b629-634e-c493-ec882cd476b5,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,tariq.patel@corranfreight.example,Tariq Patel,a8aae6ca-90c3-79cb-f06e-6140a19ec7f9,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,mia.bell@corranfreight.example,Mia Bell,bb4f7b13-6b2b-59ec-bf05-ed64e24b6bd3,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,ella.robertson@corranfreight.example,Ella Robertson,3e290204-0283-fdfd-7bd4-7bf4dceaed2d,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,ravi.wallace@corranfreight.example,Ravi Wallace,f980212a-2612-675f-3351-6cc01d05c4e4,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,morag.clark@corranfreight.example,Morag Clark,a5bce99f-0d01-4a23-d273-a679206f018e,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,megan.hussain@corranfreight.example,Megan Hussain,77d4daa1-f750-901c-7d8e-61c139194aab,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,chen.thomson@corranfreight.example,Chen Thomson,35aa653b-4563-d5dd-2bc8-99e2170c6872,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,leah.fraser@corranfreight.example,Leah Fraser,691b6ad0-d905-2a70-2b2f-2792696ec9ae,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,beth.walker@corranfreight.example,Beth Walker,9cd1a7a1-6dae-1c07-0851-dd351e3100fe,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,amelia.ferguson@corranfreight.example,Amelia Ferguson,a705ab3b-c65b-986a-c226-e5a1977482bd,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,joel.macdonald@corranfreight.example,Joel MacDonald,8ea1b74d-5294-d076-574c-74e334912324,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,amira.reid@corranfreight.example,Amira Reid,2887d1f2-7ca1-02f0-77f4-584b2cc70404,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,harry.campbell@corranfreight.example,Harry Campbell,55f5874e-324b-2e40-58cc-64db254bcb37,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,amira.kowalski@corranfreight.example,Amira Kowalski,316a5361-5642-2b47-67c9-9fb22f90347e,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,ivy.mitchell@corranfreight.example,Ivy Mitchell,33294045-140c-7a57-ff78-628df2e211b8,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,rosie.silva@corranfreight.example,Rosie Silva,2ea1db53-9ba1-de71-7642-85d058b95337,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,kirsty.lindsay@corranfreight.example,Kirsty Lindsay,97e53dfe-705b-1b38-8607-75ebc6478ec8,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,niamh.duncan@corranfreight.example,Niamh Duncan,50ae4c41-6a52-7c4b-a23f-a0d490a0e579,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ryan.simpson@corranfreight.example,Ryan Simpson,3e293de5-e6bf-de65-2711-597f4fdb66d9,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,callum.patel@corranfreight.example,Callum Patel,2e82ee61-ec8e-1920-eb2b-035d9e19196d,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,mia.watson@corranfreight.example,Mia Watson,f2c2d572-6353-e7d8-eb48-8d94fec21450,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,euan.nowak@corranfreight.example,Euan Nowak,44c176e4-1fac-dcc1-9afa-0ad2a9ba21e3,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,ama.mitchell@corranfreight.example,Ama Mitchell,670b55a9-8bca-2584-708c-cb94ec5fe3c2,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,ama.garcia@corranfreight.example,Ama Garcia,b6bee5b6-4458-0c8e-0aa7-f67899813b33,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,elena.campbell@corranfreight.example,Elena Campbell,d605529a-b7ef-53b1-15f2-645e09ffeed6,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,amelia.novak@corranfreight.example,Amelia Novak,c211d647-fd4a-77b8-4b13-f9528f1fc8f3,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,kieran.murray@corranfreight.example,Kieran Murray,fba9928b-0fba-76e5-8013-b69814fdef1c,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,oliver.murray@corranfreight.example,Oliver Murray,1b87fa6e-97e1-1c49-1c16-833e60033bc0,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,isla.anderson@corranfreight.example,Isla Anderson,6a5b4659-e6e6-e4a0-8d41-3c1d1f1cd61e,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,sofia.shaw@corranfreight.example,Sofia Shaw,839fa1ed-10fe-ea31-10fe-3d371e81aae6,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ama.campbell@corranfreight.example,Ama Campbell,224d9664-afe2-bf49-833b-2171691ead29,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,leo.stewart@corranfreight.example,Leo Stewart,f1b13fc3-4c41-cca5-ef62-c23be96a116c,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,alfie.morrison@corranfreight.example,Alfie Morrison,8486379d-f6ea-71fb-ddfa-2ef0ca7a43e8,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,kofi.ferguson@corranfreight.example,Kofi Ferguson,17822aaa-1fb4-7ef4-66db-2542d70446c1,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,arthur.owusu@corranfreight.example,Arthur Owusu,0858670d-3292-97bc-37ef-1683cdf334fe,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,harry.hunter@corranfreight.example,Harry Hunter,d5031798-225a-a659-ebc1-c26bf9c91aa5,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,leah.mensah@corranfreight.example,Leah Mensah,ed045a34-1aeb-c11e-89bc-af5149d09649,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,callum.lindsay@corranfreight.example,Callum Lindsay,a63ff8fb-956f-4cf6-6196-e38f3a48d9df,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,connor.patel@corranfreight.example,Connor Patel,271d3186-cf21-62fe-a3fc-62acee8ff2b7,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,leah.duncan@corranfreight.example,Leah Duncan,8d51b590-ce64-02db-58b7-6f19277cdbe9,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,yasmin.mitchell@corranfreight.example,Yasmin Mitchell,b4dfafe1-f4cb-726b-cf63-3217d86a3161,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,zara.campbell@corranfreight.example,Zara Campbell,511ad302-b75b-18bf-eae5-c0c7a0b469e8,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,mateo.byrne@corranfreight.example,Mateo Byrne,1ad34563-2cb9-a776-4e6d-6072c67659c1,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,isla.morrison@corranfreight.example,Isla Morrison,965ebbed-766a-4acc-0cf5-c130b306d782,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,holly.novak@corranfreight.example,Holly Novak,035e545a-836d-97c0-51c6-37fd1cfc6386,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,priya.fraser@corranfreight.example,Priya Fraser,e9ca5151-74ad-a023-8813-d7ca536a5c65,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,imran.clark@corranfreight.example,Imran Clark,bb99332b-865d-a732-9237-6816fbd56e1e,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,rosie.hussain@corranfreight.example,Rosie Hussain,502938bd-4d52-3ae2-8c79-0e4ab53e048e,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,jack.hunter@corranfreight.example,Jack Hunter,233af204-4d53-48fd-86a4-aeea46488c6a,Operations,Operations Coordinator,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,arthur.young@corranfreight.example,Arthur Young,f3ceecc6-eac4-c802-5deb-7ba0716620f6,Operations,Operations Coordinator,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,mateo.begum@corranfreight.example,Mateo Begum,33ca1911-0bd2-eaa9-d10b-f0731c36ad36,Operations,Operations Coordinator,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,leila.kerr@corranfreight.example,Leila Kerr,fd110995-ed36-09c2-6aae-cd0d38f630bc,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,kirsty.nowak@corranfreight.example,Kirsty Nowak,70054510-e2a3-b620-313d-d23e1dced190,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,megan.graham@corranfreight.example,Megan Graham,aabcb912-f658-00ac-982d-a8720f6dc657,Warehouse,Warehouse Operative,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ivy.kowalski@corranfreight.example,Ivy Kowalski,bea2c2e1-20f5-8e28-e091-3333d605c9b4,Warehouse,Warehouse Operative,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,erin.wong@corranfreight.example,Erin Wong,43921db3-e9fb-1532-7d96-c8b5a3e0ed9d,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,ava.hughes@corranfreight.example,Ava Hughes,6151be9a-ae27-9c3a-9c06-8a6ea6077caf,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,freya.quinn@corranfreight.example,Freya Quinn,42bb34c6-ad4c-aaf6-f9eb-810ada76f5fc,Warehouse,Warehouse Operative,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,freya.gray@corranfreight.example,Freya Gray,456aa9d9-db91-c080-d57d-e7ee4f1db632,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,jack.begum@corranfreight.example,Jack Begum,63efbc68-364b-fa86-636e-49c2cfdf9dd4,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,yasmin.duncan@corranfreight.example,Yasmin Duncan,ede18a18-764a-41f6-140f-96755fa5b942,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,rory.shaw@corranfreight.example,Rory Shaw,4d4ea86b-8f22-c623-4a84-5489964e0daa,Warehouse,Warehouse Operative,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ivy.bell@corranfreight.example,Ivy Bell,7c69107f-a6de-76f6-d305-5e93e0b3dfe9,Warehouse,Warehouse Operative,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,arthur.wong@corranfreight.example,Arthur Wong,dafd0543-2192-d04e-4fd6-ca1dcbcd5a61,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,oliver.garcia@corranfreight.example,Oliver Garcia,c33e9db5-8f2b-fa1a-7bbe-79d345352be2,Warehouse,Warehouse Operative,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,erin.silva@corranfreight.example,Erin Silva,bf6d1285-bce9-0180-5343-7f5be805b43d,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,kirsty.stewart@corranfreight.example,Kirsty Stewart,8031e4d6-91ed-faba-72b7-b92f2c7facdb,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,liam.garcia@corranfreight.example,Liam Garcia,59cfd10b-c7e2-4b4c-5b8e-408397b0c094,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,alfie.ross@corranfreight.example,Alfie Ross,6c1f436d-e8d6-75cd-00ac-234b60518588,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,liam.thomson@corranfreight.example,Liam Thomson,3f141da9-cdd3-106e-ae24-7f640a774cca,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,ola.shaw@corranfreight.example,Ola Shaw,b005cc91-52f9-6022-fb13-ebe02ebc2649,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,grace.thomson@corranfreight.example,Grace Thomson,63211ee5-311e-c320-d363-9ea48841d663,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,callum.thomson@corranfreight.example,Callum Thomson,7d25b35a-73ca-c346-c19c-01a610b40d4d,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,ola.anderson@corranfreight.example,Ola Anderson,aace022b-9e73-5e94-9988-267467427021,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,chloe.shaw@corranfreight.example,Chloe Shaw,14a32cb1-6db9-dc7a-5b3b-492fc4caea6a,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,leo.byrne@corranfreight.example,Leo Byrne,6265f58e-b356-30ef-285d-66d966bf71bb,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,sophie.thomson@corranfreight.example,Sophie Thomson,8d4fe444-c9ee-ecf4-3f11-d242dc2420e6,Warehouse,Warehouse Operative,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,luca.murray@corranfreight.example,Luca Murray,638ebbba-8653-6d37-f264-559a70e8c138,Warehouse,Warehouse Operative,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,sophie.begum@corranfreight.example,Sophie Begum,1dc6a09f-a506-861f-69da-c5871817f9cd,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,leah.boyd@corranfreight.example,Leah Boyd,ea690ff6-1dcc-ae02-e19c-1a83fab6cad4,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,amelia.stewart@corranfreight.example,Amelia Stewart,1c5ea6d7-4425-4cd6-e3c7-614cdab378e9,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,imran.li@corranfreight.example,Imran Li,0281b9e6-d5af-c41c-8a71-5b313233a1cb,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,kirsty.rossi@corranfreight.example,Kirsty Rossi,dd8bc443-dba3-2f2d-f0dd-38e306c24e29,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,aidan.murray@corranfreight.example,Aidan Murray,e0fd5fa1-2544-3d4c-777c-d7b331727e04,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,rory.macdonald@corranfreight.example,Rory MacDonald,9b184c64-df90-41f2-2baa-12df3bcc8b8e,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,oscar.li@corranfreight.example,Oscar Li,e869bf75-d61a-f5d5-30dd-751882170983,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,luca.quinn@corranfreight.example,Luca Quinn,829ada05-52c3-9d6a-6451-93b3d25ccc4c,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,mateo.mitchell@corranfreight.example,Mateo Mitchell,e91ecd99-014e-8a33-b4be-b97d6a76ff39,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,ola.mensah@corranfreight.example,Ola Mensah,09d0378b-670b-4e64-f81f-862da5af413e,Warehouse,Warehouse Operative,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,chloe.novak@corranfreight.example,Chloe Novak,9ca1a102-ad88-8a22-849c-d06d09c1ac86,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,rory.quinn@corranfreight.example,Rory Quinn,9a73692f-6016-ecc0-fc7a-f2efa5a21ce7,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,zara.boyd@corranfreight.example,Zara Boyd,4c432ac2-76b8-1fd9-9273-288719cb376d,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,tomasz.mitchell@corranfreight.example,Tomasz Mitchell,13e18dfc-2426-8008-81c3-34c5849bf1cb,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,liam.silva@corranfreight.example,Liam Silva,b005b082-04f6-ea5a-37ea-dcaf03631dde,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,theo.novak@corranfreight.example,Theo Novak,cc35d30d-43e6-2064-b81e-85edb5d5100d,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,hannah.clark@corranfreight.example,Hannah Clark,fef27e26-e650-0611-1d5e-f9cad6f51143,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,megan.ferguson@corranfreight.example,Megan Ferguson,952ca7f6-5aec-157c-e5ad-e89b76942ad6,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,tariq.begum@corranfreight.example,Tariq Begum,b37f4f92-ea86-ed59-8225-d3fe1733a4f4,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,owen.owusu@corranfreight.example,Owen Owusu,fdd79538-57e7-c949-bffe-3d248f06775b,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,kieran.anderson@corranfreight.example,Kieran Anderson,9882a3b9-4b81-e896-5717-85c1d873076f,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,ines.wong@corranfreight.example,Ines Wong,dbefcab4-5288-3174-837e-6ddad2287e01,Warehouse,Warehouse Operative,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ruairidh.gray@corranfreight.example,Ruairidh Gray,0787fbc0-d816-3401-aa5b-6ba05bcf37d8,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,euan.macdonald@corranfreight.example,Euan MacDonald,5fb74c08-a917-fdcf-5d23-660a2a258921,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,finley.mensah@corranfreight.example,Finley Mensah,1e00d592-a9a1-9340-907e-3beaa30b073e,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.quinn@corranfreight.example,Shona Quinn,c9e23490-2ba0-c30a-4bc4-d72df34aa158,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,ama.stewart@corranfreight.example,Ama Stewart,da5cef35-f668-2432-cddc-fbc6789ea8e6,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,zara.hunter@corranfreight.example,Zara Hunter,15312e67-02a3-770f-d6dc-d4a8fb364cb1,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,ella.ferguson@corranfreight.example,Ella Ferguson,e7037d5b-8f74-6386-eb42-705f209f1501,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,liam.macdonald@corranfreight.example,Liam MacDonald,da65036c-b8ce-5e5c-8abd-90b10ded6e2c,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,freya.young@corranfreight.example,Freya Young,c9a7631d-9875-9005-369b-275c1c883b30,Warehouse,Warehouse Operative,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.byrne@corranfreight.example,Shona Byrne,470841cb-3ebf-feae-9dbe-d6eb17b4c665,Warehouse,Warehouse Operative,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,kirsty.paterson@corranfreight.example,Kirsty Paterson,766ea02e-c2f3-2a53-1178-152ae98cf136,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,iain.wallace@corranfreight.example,Iain Wallace,4c5df36b-2337-6a69-ffb0-59148a621852,Sales,Account Manager,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,chen.shaw@corranfreight.example,Chen Shaw,0c3596dc-5a63-f34e-5d0b-4009a0400519,Sales,Account Manager,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,finley.young@corranfreight.example,Finley Young,6c0301c4-0433-0ff4-af38-24fc3d1198d2,Sales,Account Manager,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ivy.murray@corranfreight.example,Ivy Murray,c61cc848-3738-841f-dd5e-e6868177f0ee,Sales,Account Manager,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,liam.hamilton@corranfreight.example,Liam Hamilton,5404f504-79ef-d460-56c9-2e51ca054e58,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,luca.robertson@corranfreight.example,Luca Robertson,717a512a-541a-b153-9218-1e35060a1e66,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,iain.young@corranfreight.example,Iain Young,1f6157e6-0d9c-2602-a0b6-513758e750c0,Sales,Account Manager,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,mateo.duncan@corranfreight.example,Mateo Duncan,d71631c4-eb95-7231-c0e1-cf18c25459dc,Sales,Account Manager,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,luca.reid@corranfreight.example,Luca Reid,bf2badb0-429f-e210-b2e8-95c1699cd020,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,ama.macdonald@corranfreight.example,Ama MacDonald,5bce0232-5bda-333e-a5fc-3fdbc798962d,Sales,Account Manager,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,fraser.hughes@corranfreight.example,Fraser Hughes,4f1b98f1-aa4e-d57f-420a-d179e2f0722d,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,connor.hughes@corranfreight.example,Connor Hughes,0cb6c0ff-8ffe-9b28-6ce5-5ca7f7da99d2,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,ewan.thomson@corranfreight.example,Ewan Thomson,b877c3b3-7e33-a344-d016-fd2500ebf46c,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,ama.silva@corranfreight.example,Ama Silva,47444c47-b537-b833-6723-98893fa923c4,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,aidan.reid@corranfreight.example,Aidan Reid,bf8b3fed-de12-f5fb-d54c-d348d0ccc46b,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,hannah.simpson@corranfreight.example,Hannah Simpson,b27ba165-c946-b056-8098-6edce9b8b5d4,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,abbie.walker@corranfreight.example,Abbie Walker,4df6c9b9-ce07-0a22-fa6c-d9471db534a6,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,holly.duncan@corranfreight.example,Holly Duncan,c2415bdd-dd4c-d289-08c1-d4c2336927e1,Sales,Account Manager,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,euan.mitchell@corranfreight.example,Euan Mitchell,fd33faf8-6d4c-15e8-0b20-fc059e83c9ca,Sales,Account Manager,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,ryan.stewart@corranfreight.example,Ryan Stewart,532d9f93-4b75-3767-2be6-fef84a2e68dd,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,mateo.kerr@corranfreight.example,Mateo Kerr,b36502f0-f305-0392-64d3-4ca422239738,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,kirsty.ferguson@corranfreight.example,Kirsty Ferguson,63cdae0a-793e-fda0-6b0e-6b5dbfb7f80f,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,ravi.shaw@corranfreight.example,Ravi Shaw,fb8b366b-32af-7f99-410b-e0b199e96c4f,Sales,Account Manager,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,rory.anderson@corranfreight.example,Rory Anderson,5c4eb993-0e66-56ff-7a16-722a5e5ca7b6,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,priya.quinn@corranfreight.example,Priya Quinn,8ee4a34b-7792-0378-b517-3ee9130f1e77,Sales,Account Manager,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ella.hughes@corranfreight.example,Ella Hughes,c6a4619b-78ad-f53d-38c8-7b6051812319,Sales,Account Manager,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,arthur.macdonald@corranfreight.example,Arthur MacDonald,d1b08024-c5df-d6e6-2b4d-fa47b2617b85,Sales,Account Manager,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,sophie.kerr@corranfreight.example,Sophie Kerr,8a1ed0a0-6bca-7640-7571-29136fb14f6d,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,morag.li@corranfreight.example,Morag Li,b8a5d9b2-4c18-0886-f339-a3fb6aa986c7,Sales,Account Manager,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,fiona.thomson@corranfreight.example,Fiona Thomson,64018927-a1e7-7dfd-1fe5-cd1348879cc9,Sales,Account Manager,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,harry.paterson@corranfreight.example,Harry Paterson,33248a31-941c-67fd-fc2c-361ac8a30cc0,Sales,Account Manager,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.paterson@corranfreight.example,Shona Paterson,c6a10cf0-0983-9356-b262-741e4604969e,Sales,Account Manager,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,declan.graham@corranfreight.example,Declan Graham,aa718dcc-f7ae-b4ef-81e1-5a60bd40d5bb,Customer Service,Customer Service Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,amira.boyd@corranfreight.example,Amira Boyd,91f242c5-9979-1dbe-8f0e-4cd14d56ac70,Customer Service,Customer Service Advisor,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,rory.bell@corranfreight.example,Rory Bell,6582ac88-5805-2d29-6a70-403ad0929c45,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,lily.campbell@corranfreight.example,Lily Campbell,652893b5-d8eb-948e-5cd5-c3318ec634ca,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,beth.byrne@corranfreight.example,Beth Byrne,bd5fa789-a695-d807-d1b7-3a4d6433aaae,Customer Service,Customer Service Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ruairidh.wong@corranfreight.example,Ruairidh Wong,a1ce7326-0115-8e22-74c3-565d78904ce4,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,rory.wong@corranfreight.example,Rory Wong,f1f844b1-d1dd-fd7a-6b72-de1e8170e4d5,Customer Service,Customer Service Advisor,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,elena.silva@corranfreight.example,Elena Silva,f01394bf-c536-31f4-b6f2-9cf78cf79251,Customer Service,Customer Service Advisor,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,beth.doyle@corranfreight.example,Beth Doyle,c1183d6e-237c-8a47-e33e-1a6d4958925b,Customer Service,Customer Service Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,abbie.mitchell@corranfreight.example,Abbie Mitchell,c65840ae-cf55-b9ae-b67c-88acc2fd8160,Customer Service,Customer Service Advisor,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,isla.hussain@corranfreight.example,Isla Hussain,456bc0c7-86e3-918f-4380-4bfdf7e5184f,Customer Service,Customer Service Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,isla.wong@corranfreight.example,Isla Wong,5bf27463-3342-065b-736b-324b0a8a9420,Customer Service,Customer Service Advisor,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,megan.morrison@corranfreight.example,Megan Morrison,394b460b-5872-83df-4aa2-2f295b266db5,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,oliver.silva@corranfreight.example,Oliver Silva,82a5d47c-c306-64f9-9b87-0ddaae4425e6,Customer Service,Customer Service Advisor,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,finley.anderson@corranfreight.example,Finley Anderson,e99ba8b6-4b4e-f4fa-88c5-037e8e2c33bf,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,priya.novak@corranfreight.example,Priya Novak,991b5cc6-27e7-ef21-1748-2a658f159a96,Customer Service,Customer Service Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.bell@corranfreight.example,Shona Bell,fe562ae6-d953-7b80-b95f-22bd0ca22587,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,oliver.walker@corranfreight.example,Oliver Walker,3d741099-9016-259b-0bba-d926021b7d4a,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,marek.ferguson@corranfreight.example,Marek Ferguson,0c1a47e1-e2f7-c0fa-a68a-327cd7bc1de1,Customer Service,Customer Service Advisor,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,leah.rossi@corranfreight.example,Leah Rossi,d8ad72fd-8562-f67f-4b81-64f2684ac6cd,Customer Service,Customer Service Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,leah.hughes@corranfreight.example,Leah Hughes,5cc01928-cc96-1ac4-d72f-d4359befc1b1,Customer Service,Customer Service Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,beth.shaw@corranfreight.example,Beth Shaw,3d23f4a3-3a75-9402-e5d6-227b284ee46d,Customer Service,Customer Service Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ivy.ahmed@corranfreight.example,Ivy Ahmed,425bf05d-d81d-5104-406b-6ef530da66ed,Customer Service,Customer Service Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,lily.ross@corranfreight.example,Lily Ross,ce292b55-2060-0221-aa03-0b2e6dc776de,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,leo.silva@corranfreight.example,Leo Silva,6e77e3f0-20f6-279e-8451-d4cf39482942,Customer Service,Customer Service Advisor,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,callum.walker@corranfreight.example,Callum Walker,c477234f-3d32-88f8-4309-3d70ac2f60b6,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,leo.murray@corranfreight.example,Leo Murray,7c250a30-3bd2-7a87-d1ff-966fb7b572c2,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,grace.shaw@corranfreight.example,Grace Shaw,59a9d916-7e39-a464-360a-380b87c3dd92,Customer Service,Customer Service Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ava.owusu@corranfreight.example,Ava Owusu,74e0cf8b-661e-cdad-9e57-264c3d651e65,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,declan.campbell@corranfreight.example,Declan Campbell,ea2f62ae-d1a6-b694-e894-7049175bfbd6,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,mateo.nowak@corranfreight.example,Mateo Nowak,0fd66cbb-2800-b889-4069-c37a442ed074,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,sofia.paterson@corranfreight.example,Sofia Paterson,ac517834-ff34-6b55-b107-c4c7ab219f82,Customer Service,Customer Service Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.watson@corranfreight.example,Shona Watson,0a225da8-8d6e-4ce2-20cc-8971a61ed070,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,joel.mensah@corranfreight.example,Joel Mensah,72196942-74d2-b7cc-a3be-1e4aaa60a684,Customer Service,Customer Service Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,rosie.graham@corranfreight.example,Rosie Graham,d1506c9d-3b54-9576-292c-673ceaf8f63e,Customer Service,Customer Service Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ivy.hamilton@corranfreight.example,Ivy Hamilton,a57118d1-5c2e-57f9-13ba-e18044e060b9,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,connor.hunter@corranfreight.example,Connor Hunter,f074ddb2-2d02-1d5f-0df0-88378aef55e8,Customer Service,Customer Service Advisor,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,lily.bell@corranfreight.example,Lily Bell,4ce21374-7691-f5de-6167-208c992d4bd0,Customer Service,Customer Service Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,abbie.robertson@corranfreight.example,Abbie Robertson,2ea8efa5-e3fc-238d-9099-1572d7417a49,Customer Service,Customer Service Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,samir.watson@corranfreight.example,Samir Watson,e45c5abe-1a80-d346-aacf-7774ca00694a,Finance,Finance Assistant,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,tomasz.shaw@corranfreight.example,Tomasz Shaw,65c5f6da-a69a-8a83-79ea-c444dd5cf2d3,Finance,Finance Assistant,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.shaw@corranfreight.example,Shona Shaw,a9c7ef99-9cfe-ffbb-1b8d-d8933ec46f0b,Finance,Finance Assistant,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,morag.kerr@corranfreight.example,Morag Kerr,d98bf295-91f3-dde7-92ed-d427509b4b70,Finance,Finance Assistant,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,grace.mitchell@corranfreight.example,Grace Mitchell,6be38bed-02da-f19e-84db-905320d8941f,Finance,Finance Assistant,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,ola.simpson@corranfreight.example,Ola Simpson,a11f6e17-7ef6-cc81-6294-dca6dc0f73da,Finance,Finance Assistant,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,sofia.campbell@corranfreight.example,Sofia Campbell,b32f084b-2e3d-1115-1616-cfd0c1f2598d,Finance,Finance Assistant,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,tariq.gray@corranfreight.example,Tariq Gray,36bc8855-269f-862a-5aa2-185bab00418c,Finance,Finance Assistant,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,chen.stewart@corranfreight.example,Chen Stewart,5b14c0ce-6ad4-aee7-694a-e6a60d3abfd1,Finance,Finance Assistant,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,harry.byrne@corranfreight.example,Harry Byrne,e1e0b543-b52c-a638-ef45-d7dc851efdc0,Finance,Finance Assistant,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,connor.graham@corranfreight.example,Connor Graham,1d26c5c0-a951-321b-77c6-437301ced124,Finance,Finance Assistant,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,kofi.doyle@corranfreight.example,Kofi Doyle,55633073-5d15-1b73-5fa7-9a0a67a5ffd8,Finance,Finance Assistant,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ola.byrne@corranfreight.example,Ola Byrne,e02fbc23-6f54-d52d-4db2-6ef53137a99f,Finance,Finance Assistant,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,owen.ross@corranfreight.example,Owen Ross,93a5a71a-c837-942a-aa8c-43057af04c4a,Finance,Finance Assistant,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,lily.walker@corranfreight.example,Lily Walker,f5dafd9f-a27a-1831-fb4e-c9a1ebfe6689,Finance,Finance Assistant,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,iain.morrison@corranfreight.example,Iain Morrison,df61f4a1-19c1-69e6-a869-174bbf2fe647,Finance,Finance Assistant,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,theo.hughes@corranfreight.example,Theo Hughes,49a4a0c7-0f94-5eb7-a7d0-5df6678052fe,Finance,Finance Assistant,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,fraser.boyd@corranfreight.example,Fraser Boyd,418fc826-476c-d64c-810a-b11cb052cfed,Finance,Finance Assistant,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ewan.gray@corranfreight.example,Ewan Gray,f9c65c1c-0fa2-064e-f7b2-9b8008deb9e7,Finance,Finance Assistant,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,kofi.kerr@corranfreight.example,Kofi Kerr,cad44b79-0d45-7792-3e89-b25ed72917fc,Finance,Finance Assistant,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,ivy.hughes@corranfreight.example,Ivy Hughes,7e7211aa-8f04-9d30-f6a6-0afce74194dc,Finance,Finance Assistant,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,aidan.graham@corranfreight.example,Aidan Graham,a2a77820-e051-384c-faae-37b222db1861,Finance,Finance Assistant,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,ryan.walker@corranfreight.example,Ryan Walker,821e476a-3e74-0cf6-50ac-b7fde37c53bf,Finance,Finance Assistant,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,chen.garcia@corranfreight.example,Chen Garcia,51fdd8af-7399-d0e2-b092-48de3c087ccc,Finance,Finance Assistant,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,ola.kowalski@corranfreight.example,Ola Kowalski,12068b32-06e1-9f9d-e104-58b5ae99ce0c,IT,IT Support Analyst,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.fraser@corranfreight.example,Shona Fraser,f5f439f2-4308-2f6e-8263-1ff309c95d10,IT,IT Support Analyst,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,leila.ferguson@corranfreight.example,Leila Ferguson,ceef1b1d-881d-1e44-ce9e-bd5592bfbef6,IT,IT Support Analyst,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,oliver.scott@corranfreight.example,Oliver Scott,2df97e94-8c47-2928-f5e9-b04800c1370a,IT,IT Support Analyst,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,marek.garcia@corranfreight.example,Marek Garcia,152846f3-64dc-f36a-f2d1-5264bc95853d,IT,IT Support Analyst,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,morag.novak@corranfreight.example,Morag Novak,c0bf8f2b-fbf1-cb23-5a32-e7316bda525c,IT,IT Support Analyst,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,ola.hughes@corranfreight.example,Ola Hughes,8396a0fa-2f54-98e1-1cdb-9037a7c05086,IT,IT Support Analyst,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,oliver.wallace@corranfreight.example,Oliver Wallace,3ba201e0-7f93-e665-5b6f-b7bec196b972,IT,IT Support Analyst,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,zara.murray@corranfreight.example,Zara Murray,6b55077d-7652-291e-2cce-3f86fdfa1f3c,IT,IT Support Analyst,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,chloe.mensah@corranfreight.example,Chloe Mensah,6e69aa81-5fe4-e5c3-d0af-a4df1f647a76,IT,IT Support Analyst,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,oscar.macdonald@corranfreight.example,Oscar MacDonald,21a502b1-ce38-5582-a83e-aafb83e4daab,IT,IT Support Analyst,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,finley.macdonald@corranfreight.example,Finley MacDonald,9cdfad19-b511-6955-5e75-9de1991a7de9,IT,IT Support Analyst,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,beth.macdonald@corranfreight.example,Beth MacDonald,7387f0b1-f709-450d-4754-730695162dbf,IT,IT Support Analyst,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,rosie.watson@corranfreight.example,Rosie Watson,c3a7426c-b342-f96f-6660-2acc91682bac,IT,IT Support Analyst,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,priya.robertson@corranfreight.example,Priya Robertson,a6bf076a-d87a-8345-c529-d0427240d564,IT,IT Support Analyst,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,yasmin.ross@corranfreight.example,Yasmin Ross,b46b2137-c4b1-b825-5e79-24bbeb5f190d,IT,IT Support Analyst,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,elena.li@corranfreight.example,Elena Li,355a6b79-ea4b-a63a-75d4-bbe1842aba6f,HR,HR Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,isla.doyle@corranfreight.example,Isla Doyle,4c8de973-0359-a40f-9ea7-86a4f58ed8c7,HR,HR Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,arthur.novak@corranfreight.example,Arthur Novak,dbba546e-c5a8-67be-d567-b6c5096635c9,HR,HR Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,hannah.paterson@corranfreight.example,Hannah Paterson,90baa464-49ee-9739-be11-b8ebaa57c6ef,HR,HR Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,elena.boyd@corranfreight.example,Elena Boyd,7729bb5c-4804-e182-4353-d2d28849cde2,HR,HR Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,kieran.morrison@corranfreight.example,Kieran Morrison,dbaaa5c4-185e-5386-0e62-d30420fcca05,HR,HR Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,connor.watson@corranfreight.example,Connor Watson,0ade62da-e08f-a8ff-c9eb-4a9dc56d09e8,HR,HR Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,lily.hughes@corranfreight.example,Lily Hughes,f121189d-a54b-b9a7-cf7b-40dbff504e0d,HR,HR Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,samir.patel@corranfreight.example,Samir Patel,c0f1daf5-3a1f-f3dc-62d3-7c753967c422,HR,HR Advisor,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,tomasz.fraser@corranfreight.example,Tomasz Fraser,81330b28-3787-62aa-050c-2cb8495e5f31,HR,HR Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,ola.duncan@corranfreight.example,Ola Duncan,8e928d8a-0f8c-fdfe-f720-791e692b998f,HR,HR Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,iain.rossi@corranfreight.example,Iain Rossi,dfa1444b-4c7f-008d-cafd-7a24d01b0f7d,HR,HR Advisor,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,luca.mitchell@corranfreight.example,Luca Mitchell,053352a2-bcfd-a32f-c291-697a2d8e6cd1,HR,HR Advisor,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,leo.shaw@corranfreight.example,Leo Shaw,9889eb19-a37f-2261-e279-846fb5fb618f,HR,HR Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,yasmin.hunter@corranfreight.example,Yasmin Hunter,55dab788-1124-696d-56d2-50e4b6a880fa,HR,HR Advisor,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,jack.paterson@corranfreight.example,Jack Paterson,edea629f-b48a-f75d-8a1d-b9208419b1b4,Executive,HR Director,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.kennedy@corranfreight.example,Shona Kennedy,821cd03a-6695-18c3-b883-e6d7518a1925,Executive,HR Director,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,beth.clark@corranfreight.example,Beth Clark,4bdfd64a-ec9a-f2ea-57ec-01930536a322,Executive,Director of Operations,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,imran.byrne@corranfreight.example,Imran Byrne,f7e2ee23-e416-bd71-2b7d-06e6a47c26c2,Executive,IT Director,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,iain.kowalski@corranfreight.example,Iain Kowalski,48e5c414-3c52-3e04-f831-64544462e329,Executive,HR Director,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,freya.mitchell@corranfreight.example,Freya Mitchell,dbe477d6-e97f-a9a0-73ff-fa736ddcbe0c,Executive,IT Director,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,erin.stewart@corranfreight.example,Erin Stewart,5406ac9e-fc6c-bcc0-66d2-d3bd138b8c6c,Executive,Sales Director,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,tariq.stewart@corranfreight.example,Tariq Stewart,f92105ec-4373-641e-47b7-e1aecc173cf0,Marketing,Marketing Executive,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,connor.owusu@corranfreight.example,Connor Owusu,f7d447d0-711b-e3b3-668e-43cd86166f61,Marketing,Marketing Executive,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,niamh.macdonald@corranfreight.example,Niamh MacDonald,53e63ebd-608d-6a01-7674-5766e83b4349,Marketing,Marketing Executive,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,theo.quinn@corranfreight.example,Theo Quinn,45bb1e41-f66f-df39-f752-061dcae866bb,Marketing,Marketing Executive,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,leo.reid@corranfreight.example,Leo Reid,3e973fa3-974a-b007-aff8-3f74f362b289,Marketing,Marketing Executive,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,freya.lindsay@corranfreight.example,Freya Lindsay,4ac542f3-28a3-dc9a-ff83-5fed33923314,Marketing,Marketing Executive,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,morag.boyd@corranfreight.example,Morag Boyd,7d685819-0d84-6235-750d-d01ee2bc3664,Marketing,Marketing Executive,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,morag.murray@corranfreight.example,Morag Murray,35d1f324-3fe4-9c0f-e60f-caab157e45d5,Marketing,Marketing Executive,Aberdeen,GB,[],True,True,False
+2026-11-30T23:00:00Z,finley.duncan@corranfreight.example,Finley Duncan,f47da389-c1c8-1e7f-5367-1c0e29b6c867,Marketing,Marketing Executive,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,imran.anderson@corranfreight.example,Imran Anderson,fd67fcba-d6ef-f24d-b185-e78b98a90e49,Marketing,Marketing Executive,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,ruairidh.byrne@corranfreight.example,Ruairidh Byrne,9a3cd502-b4d6-db88-34fc-e061c83fd15a,Marketing,Marketing Executive,Leeds,GB,[],True,True,False
+2026-11-30T23:00:00Z,kirsty.graham@corranfreight.example,Kirsty Graham,2ad8eb79-c7b3-c1ba-f159-eac0af7cb871,Marketing,Marketing Executive,Bristol,GB,[],True,True,False
+2026-11-30T23:00:00Z,mr-boardroom-lds@corranfreight.example,Boardroom (Leeds) Teams Room,03c27a5c-b896-01db-ba74-b24abd2f8a17,Facilities,Meeting room,Leeds,GB,[],False,True,True

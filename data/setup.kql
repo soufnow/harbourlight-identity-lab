@@ -1,0 +1,110 @@
+// Harbourlight identity lab - setup script
+// 'KQL for Identity Threat Hunting' by Adam Ward
+// Paste this whole script into your free Azure Data Explorer cluster, select the database
+// 'HarbourlightIdentity', and press Run. It takes about two minutes. Safe to run again: it rebuilds every table.
+// Dates move forward in whole weeks so the lab always ends within the last seven days.
+
+.execute database script <|
+.set-or-replace SigninLogs <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, UserPrincipalName:string, UserDisplayName:string, UserId:string, AppDisplayName:string, AppId:string, ResourceDisplayName:string, IPAddress:string, Location:string, LocationDetails:dynamic, AutonomousSystemNumber:string, ResultType:string, ResultDescription:string, Status:dynamic, AuthenticationRequirement:string, AuthenticationDetails:string, AuthenticationProtocol:string, OriginalTransferMethod:string, ClientAppUsed:string, UserAgent:string, DeviceDetail:dynamic, IsInteractive:bool, IncomingTokenType:string, SessionId:string, UniqueTokenIdentifier:string, CorrelationId:string, ConditionalAccessStatus:string, RiskLevelDuringSignIn:string, RiskState:string, NetworkLocationDetails:string, TokenIssuerType:string)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/data/SigninLogs.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift
+
+.set-or-replace AADNonInteractiveUserSignInLogs <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, UserPrincipalName:string, UserDisplayName:string, UserId:string, AppDisplayName:string, AppId:string, ResourceDisplayName:string, IPAddress:string, Location:string, LocationDetails:string, AutonomousSystemNumber:string, ResultType:string, ResultDescription:string, Status:string, AuthenticationRequirement:string, AuthenticationDetails:string, AuthenticationProtocol:string, OriginalTransferMethod:string, ClientAppUsed:string, UserAgent:string, DeviceDetail:string, IsInteractive:bool, IncomingTokenType:string, SessionId:string, UniqueTokenIdentifier:string, CorrelationId:string, ConditionalAccessStatus:string, RiskLevelDuringSignIn:string, RiskState:string, NetworkLocationDetails:string, TokenIssuerType:string)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/data/AADNonInteractiveUserSignInLogs-part1.csv", h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/data/AADNonInteractiveUserSignInLogs-part2.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift
+
+.set-or-replace AADServicePrincipalSignInLogs <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, ServicePrincipalId:string, ServicePrincipalName:string, AppId:string, ServicePrincipalCredentialKeyId:string, ClientCredentialType:string, IPAddress:string, Location:string, LocationDetails:dynamic, AutonomousSystemNumber:string, ResourceDisplayName:string, ResultType:string, ResultDescription:string, UniqueTokenIdentifier:string, CorrelationId:string, ConditionalAccessStatus:string)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/data/AADServicePrincipalSignInLogs.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift
+
+.set-or-replace AuditLogs <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, OperationName:string, ActivityDisplayName:string, Category:string, LoggedByService:string, Result:string, ResultReason:string, InitiatedBy:dynamic, TargetResources:dynamic, AdditionalDetails:dynamic, CorrelationId:string, Id:string)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/data/AuditLogs.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift
+
+.set-or-replace MicrosoftGraphActivityLogs <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, RequestId:string, RequestMethod:string, RequestUri:string, ResponseStatusCode:int, ResponseSizeBytes:long, DurationMs:int, AppId:string, ServicePrincipalId:string, UserId:string, IPAddress:string, Location:string, UserAgent:string, Roles:string, Scopes:string, SignInActivityId:string, ClientAuthMethod:int, TokenIssuedAt:datetime, ApiVersion:string)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/data/MicrosoftGraphActivityLogs.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift, TokenIssuedAt = TokenIssuedAt + LabShift
+
+.set-or-replace OfficeActivity <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, Operation:string, OfficeWorkload:string, UserId:string, ClientIP:string, Parameters:string, OfficeObjectId:string, SessionId:string, ResultStatus:string)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/data/OfficeActivity.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift
+
+.set-or-replace IdentityInfo <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, AccountUPN:string, AccountDisplayName:string, AccountObjectId:string, Department:string, JobTitle:string, City:string, Country:string, AssignedRoles:dynamic, IsMFARegistered:bool, IsAccountEnabled:bool, IsServiceAccount:bool)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/data/IdentityInfo.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift
+
+.set-or-replace AADUserRiskEvents <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, UserPrincipalName:string, UserId:string, RiskEventType:string, RiskLevel:string, RiskState:string, RiskDetail:string, DetectionTimingType:string, IpAddress:string, Location:dynamic, Source:string, TokenIssuerType:string, CorrelationId:string)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/data/AADUserRiskEvents.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift
+
+.set-or-replace SecurityAlert <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, AlertName:string, AlertSeverity:string, Description:string, ProviderName:string, VendorName:string, ProductName:string, CompromisedEntity:string, Entities:string, Status:dynamic, SystemAlertId:string, Tactics:string, StartTime:datetime, EndTime:datetime)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/data/SecurityAlert.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift, StartTime = StartTime + LabShift, EndTime = EndTime + LabShift
+
+.set-or-replace Answers <|
+datatable(DrillId:string, AnswerHash:string)
+[
+"1.1", "061567505f2f416fa6b262a335378092acc7e15cbeee17660549cb8225eebb62",
+"1.2", "92a6a32f99def322d70ea1167a99c6859ab4e8bbc593b997ec5994d244a82475",
+"1.3", "365c74daf6f0fcc1b295562aa07af8bb7e54b488bf7299a186d9e8a620f299b2",
+"2.1", "2a3b858f52f7682689e5a2d201d861682f52cab93f7b67c75ff1d9648f79ceb3",
+"2.2", "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+"2.3", "785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09",
+"3.1", "81b8a03f97e8787c53fe1a86bda042b6f0de9b0ec9c09357e107c99ba4d6948a",
+"3.2", "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+"3.3", "50553714550c4c00e4a5915d1aa2b1d0f1ec02121872395575fb6d98f601fe19",
+"3.4", "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103",
+"3.5", "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+"4.1", "14b66755d320e9d0fa548eaba9b8d0d10318110d025ad7e356c0f394d5ec9525",
+"4.2", "03413f0afded6fe69a7a39f879f558c244db312d4eca93c93eb92eb3e127348d",
+"4.3", "40e6d2ce6a68b4e1d49b5553a02985535bb6d3a5cea65a2704a46849cb5cb727",
+"4.4", "a46e37632fa6ca51a13fe39a567b3c23b28c2f47d8af6be9bd63e030e214ba38",
+"4.5", "e299172b0d2297057a8a091c197f013744ac576bf54536b368399f55306f89fc"
+]
+
+.create-merge table Progress (DrillId:string, Result:string, CheckedAt:datetime)
+
+.create-or-alter function with (docstring="Check a drill answer: CheckDrill('2.1', 'your answer')") CheckDrill(drill:string, answer:string) {
+Answers
+| where DrillId == drill
+| extend Result = iff(AnswerHash == hash_sha256(tolower(trim(@"\s+", replace_string(answer, ",", "")))), "Correct", "Not yet - try again")
+| project DrillId, Result, CheckedAt = now()
+}
+
+.create-or-alter function with (docstring="Your overall lab score") MyScore() {
+let total = toscalar(Answers | count);
+Progress
+| where Result == "Correct"
+| summarize Solved = dcount(DrillId)
+| extend Total = total, Percent = round(100.0 * Solved / total, 0)
+}
+
+// When it finishes, run this to check: you should see the row counts printed in the book.
+// union withsource=Table * | where isnotnull(TimeGenerated) | summarize Rows = count() by Table | sort by Table asc

@@ -1,0 +1,287 @@
+TimeGenerated,AccountUPN,AccountDisplayName,AccountObjectId,Department,JobTitle,City,Country,AssignedRoles,IsMFARegistered,IsAccountEnabled,IsServiceAccount
+2026-11-30T23:00:00Z,ewan.bell@harbourlight.example,Ewan Bell,bc099187-6e8b-2526-c288-dd1d765c19b7,Warehouse,Warehouse Supervisor,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,fiona.kerr@harbourlight.example,Fiona Kerr,f3423e96-5e0e-65b5-2867-d450389266a1,Finance,Finance Manager,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,imran.patel@harbourlight.example,Imran Patel,bc249bfe-fa27-f46d-ee9e-493d4ada665d,Finance,Finance Director,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,chloe.wallace@harbourlight.example,Chloe Wallace,ff039d2f-a376-417d-0f29-e8fcb0398796,Finance,Accounts Payable Officer,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,megan.ross@harbourlight.example,Megan Ross,6629493f-d02e-5e32-b4e4-5d50a9dffb67,Sales,Senior Account Manager,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,tariq.hussain@harbourlight.example,Tariq Hussain,12a00b3f-4f9a-f885-5d00-c8b1ded6a734,IT,Cloud Engineer,Glasgow,GB,"[""Cloud Application Administrator (eligible)""]",True,True,False
+2026-11-30T23:00:00Z,leah.novak@harbourlight.example,Leah Novak,8df87339-03b7-35f9-4704-458c5ae9e59d,IT,Identity Administrator,London,GB,"[""User Administrator (eligible)"",""Privileged Role Administrator (eligible)""]",True,True,False
+2026-11-30T23:00:00Z,owen.scott@harbourlight.example,Owen Scott,34aa782c-f812-cf1a-4e87-eef651b17be3,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,abbie.quinn@harbourlight.example,Abbie Quinn,760de08a-c03e-bda0-e36e-a306f060b7cf,Customer Service,Customer Service Advisor,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,aidan.reid@harbourlight.example,Aidan Reid,5ab1bb76-6373-134e-672c-a186d01d0049,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,iain.morrison@harbourlight.example,Iain Morrison,5b7088fa-2841-a217-e3b9-72c767143870,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,amelia.paterson@harbourlight.example,Amelia Paterson,65b2bea8-e499-6314-b1af-2feda7c78f0e,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,lily.fraser@harbourlight.example,Lily Fraser,81988746-26dd-0ad0-af56-3a0814773ae6,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,ryan.rossi@harbourlight.example,Ryan Rossi,9ea6d29c-44bd-635b-5ec3-644ebaf62f94,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,leila.morrison@harbourlight.example,Leila Morrison,5adf5687-2359-6652-acdf-6d5703fcf52c,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,theo.hamilton@harbourlight.example,Theo Hamilton,89c4a504-897e-a242-8ba3-46dc1d7148f6,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,noah.mensah@harbourlight.example,Noah Mensah,971eb0ae-8b0f-18c5-1e64-21986b491a5e,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,ama.li@harbourlight.example,Ama Li,2e79ab90-3a22-57b2-18a7-d0314b0361b7,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,alfie.thomson@harbourlight.example,Alfie Thomson,1289cf88-031b-eb4d-6a8e-4ce0bf989682,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,imran.shaw@harbourlight.example,Imran Shaw,eb6e3c2f-9169-56ac-1745-8af4b3a4117d,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,kirsty.ferguson@harbourlight.example,Kirsty Ferguson,d664bae3-3d40-aa23-02a5-7ac8b593b2ce,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,samir.young@harbourlight.example,Samir Young,d4b8d008-e6f7-298e-982a-f73576689b46,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,sofia.murray@harbourlight.example,Sofia Murray,c4a17c46-6053-66a9-faaf-54f1d1d8b3f9,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,imran.clark@harbourlight.example,Imran Clark,a20c84d1-b00f-9334-d4f3-ed0f61809062,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,holly.ferguson@harbourlight.example,Holly Ferguson,db01a486-3acd-dca2-fd57-9b8a11aea016,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,connor.murray@harbourlight.example,Connor Murray,e0493610-fe4d-a74d-4382-a7ee4fe193d9,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,sofia.ahmed@harbourlight.example,Sofia Ahmed,f41f8eab-04cd-b7a9-e44d-656ed5795b3c,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,liam.garcia@harbourlight.example,Liam Garcia,f5848821-b040-9ea9-ffaa-125d26f49c80,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,liam.watson@harbourlight.example,Liam Watson,5b47929d-78a3-d11c-2382-c979509bcf47,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,leah.boyd@harbourlight.example,Leah Boyd,6f18a670-b945-f1d8-19d8-9605ad5bcdda,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,megan.watson@harbourlight.example,Megan Watson,ccfc716c-0619-dfa4-74b9-a5f83908170f,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,declan.li@harbourlight.example,Declan Li,defe0956-6b4a-7fac-a44d-ddb308e23aef,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,rory.kennedy@harbourlight.example,Rory Kennedy,249a3510-550d-83db-9b91-cd41cec73907,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,mia.stewart@harbourlight.example,Mia Stewart,f3a9e0ed-f40c-a301-2f9e-976df8ef2470,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,liam.reid@harbourlight.example,Liam Reid,b1dc44d8-7eb3-f54a-4c92-a45e53675302,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,kieran.wong@harbourlight.example,Kieran Wong,3a4a8dcc-1776-e2ce-417c-f5379e402981,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,kofi.anderson@harbourlight.example,Kofi Anderson,273eab73-d6c4-bff1-0e35-11f6084f5ab0,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,arthur.mitchell@harbourlight.example,Arthur Mitchell,0fce0fba-02c4-45e6-0afa-0ac9f65d5252,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,oliver.mensah@harbourlight.example,Oliver Mensah,38984da0-8165-8266-8ec5-3e8ef8432a79,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,tomasz.hussain@harbourlight.example,Tomasz Hussain,2b9803a6-6b20-d9ab-8f1b-a61002f1fcd0,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,priya.scott@harbourlight.example,Priya Scott,e8513d1b-96e0-6b4e-e6c7-1a8b1d2ca50d,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,jack.murray@harbourlight.example,Jack Murray,fd17ca47-4c3a-e2cb-a5c0-74c9f2e13879,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,kirsty.murray@harbourlight.example,Kirsty Murray,ebde07b4-14a2-040f-1b32-089cbf8f4461,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,ivy.lindsay@harbourlight.example,Ivy Lindsay,70bccb0b-480b-8f64-24de-9ddb1d91a058,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,fiona.bell@harbourlight.example,Fiona Bell,4e90039c-ec88-afb4-6e71-3fea0c2123c4,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,leila.hughes@harbourlight.example,Leila Hughes,f303ebe7-26f4-3e76-888c-e9070f08c378,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ewan.wong@harbourlight.example,Ewan Wong,d1552507-32fe-81b2-d3b3-ebe4f25193f5,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,abbie.mitchell@harbourlight.example,Abbie Mitchell,03a3a13f-a900-1cb2-990a-02306ce2bf72,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,tariq.walker@harbourlight.example,Tariq Walker,e1e9322a-0566-158a-41bf-39f2831e2ef2,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,sophie.paterson@harbourlight.example,Sophie Paterson,b7ada8b2-1a7e-2948-7293-f463ae2634c9,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,connor.robertson@harbourlight.example,Connor Robertson,312e34a3-e904-5340-1dc3-6ceef26fb538,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,harry.morrison@harbourlight.example,Harry Morrison,fb65921b-6b78-3831-f992-143290094f47,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,hannah.kowalski@harbourlight.example,Hannah Kowalski,04d7fcd2-06e2-fac2-5a79-96e72276eb32,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,declan.graham@harbourlight.example,Declan Graham,90be553b-9438-8dc0-6477-5398471c0ce2,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,connor.paterson@harbourlight.example,Connor Paterson,6eab2e55-8eb6-5892-3d8d-3312e90c531f,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,noah.wong@harbourlight.example,Noah Wong,e0ad94d9-2247-4cbe-af1a-b81e0f9cd115,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,marek.silva@harbourlight.example,Marek Silva,a5e3fd9b-7ac0-a849-b70e-bcc389879f94,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,leo.macdonald@harbourlight.example,Leo MacDonald,6e182cec-6a63-1f1c-0abe-ebf190da3dab,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,ewan.doyle@harbourlight.example,Ewan Doyle,c37312fb-abfc-f4d2-d0a2-689c38b07168,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,hannah.owusu@harbourlight.example,Hannah Owusu,6d4f7616-1afc-fe61-829a-7e8606f82d58,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,rory.walker@harbourlight.example,Rory Walker,83a574a0-0f09-89e7-5f10-5f132aebb4cb,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,megan.hamilton@harbourlight.example,Megan Hamilton,63c52558-36f5-be2f-d81a-2017f0e9918c,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,amelia.nowak@harbourlight.example,Amelia Nowak,dcdaefdf-668f-d5d3-dbf5-d228c1ef2ca8,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ama.reid@harbourlight.example,Ama Reid,68e6870a-4f65-8a8f-bd85-b03fafb6ec6a,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,zara.nowak@harbourlight.example,Zara Nowak,45fcdc4e-dec8-a0eb-48ab-a868d95763ca,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,fiona.watson@harbourlight.example,Fiona Watson,a1a4ff3d-c016-e868-8c37-a14c4b2f77bd,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,isla.watson@harbourlight.example,Isla Watson,3dbcbfbd-4c56-970d-84eb-e1686ea60661,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,isla.nowak@harbourlight.example,Isla Nowak,c7b04bd8-a463-57e9-10bd-7cae8fd6faa0,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,ravi.duncan@harbourlight.example,Ravi Duncan,10e433a2-1755-6f28-3cc3-b4914b842266,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,sofia.mitchell@harbourlight.example,Sofia Mitchell,6a7a36aa-509c-2ca4-76c7-88218d6943ac,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,ola.begum@harbourlight.example,Ola Begum,78382721-0e1b-22f3-b22c-a93d9e61582c,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,theo.thomson@harbourlight.example,Theo Thomson,d76b0a58-d76c-dc87-8911-4a0fd522bb39,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,mateo.mensah@harbourlight.example,Mateo Mensah,b588c038-5ca2-a771-4754-b32ff931a899,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,leila.hussain@harbourlight.example,Leila Hussain,a81f6ff6-2d6e-ce77-6dcf-98a24b912c95,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,aidan.kennedy@harbourlight.example,Aidan Kennedy,1c32d6a6-448c-4d88-e427-1b291c488c9d,Operations,Operations Coordinator,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,harry.macdonald@harbourlight.example,Harry MacDonald,98b43467-ebcc-cd29-9fc8-d6aee30b9fa3,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,priya.graham@harbourlight.example,Priya Graham,d4d1ff5f-ff3d-2a6c-d048-cadb0eaae791,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,harry.quinn@harbourlight.example,Harry Quinn,524b4707-4701-679f-359b-a1284f34a117,Operations,Operations Coordinator,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,lily.bell@harbourlight.example,Lily Bell,3d14602b-fd2b-9aca-4113-d16af0cef019,Operations,Operations Coordinator,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,rory.hughes@harbourlight.example,Rory Hughes,cbea1daf-537c-d2f3-89c8-b04089f70e50,Warehouse,Warehouse Operative,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,yasmin.novak@harbourlight.example,Yasmin Novak,8cd77b93-951a-19cd-8c43-28e7a83b6dc5,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,priya.byrne@harbourlight.example,Priya Byrne,26ff118b-0d06-6e28-7ae3-006ac6bfbc27,Warehouse,Warehouse Operative,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,chen.fraser@harbourlight.example,Chen Fraser,fdb0d7d3-8558-b816-011b-11777c86244a,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,yasmin.anderson@harbourlight.example,Yasmin Anderson,a97cf213-7cfb-966f-b372-2108169ba167,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,rory.garcia@harbourlight.example,Rory Garcia,da09f8af-bea3-3e04-eb00-f7f29d25c0ac,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,freya.robertson@harbourlight.example,Freya Robertson,af2244fc-3809-6913-6e9d-4b2cb2c13a17,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,euan.kennedy@harbourlight.example,Euan Kennedy,b8355ced-d73c-f143-de7d-d266a945daf2,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,tariq.begum@harbourlight.example,Tariq Begum,91438da6-c42b-95d5-2408-136365db49c7,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ella.nowak@harbourlight.example,Ella Nowak,10d6fb9b-5174-6c88-2ba7-5dba131ed192,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,megan.anderson@harbourlight.example,Megan Anderson,45e9fd6f-ba9f-8168-a7ac-614cac92b8c9,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,oscar.paterson@harbourlight.example,Oscar Paterson,0193148c-ddef-9f48-ceb5-d0b57a577a92,Warehouse,Warehouse Operative,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,ama.young@harbourlight.example,Ama Young,221f35f6-4343-9bc3-f33d-4a4f10b2d3bb,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,arthur.reid@harbourlight.example,Arthur Reid,01ea97e6-d448-76f0-e0c4-8a150cc466ff,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,iain.quinn@harbourlight.example,Iain Quinn,1e539456-bbe8-511e-ac1b-dded0bea9c52,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,yasmin.scott@harbourlight.example,Yasmin Scott,47fae29c-be3b-98de-8a02-b928e8f045b8,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.doyle@harbourlight.example,Shona Doyle,564feb3c-6e1a-b6d4-252c-cb0ae5850055,Warehouse,Warehouse Operative,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,iain.stewart@harbourlight.example,Iain Stewart,2ccf99c3-8396-4545-be2a-d8c4154cbac2,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,sophie.stewart@harbourlight.example,Sophie Stewart,c41934a0-7005-29f1-6da7-80d321aad997,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,lily.simpson@harbourlight.example,Lily Simpson,ebd2d535-c423-6583-186f-d5b0023e621c,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,ravi.watson@harbourlight.example,Ravi Watson,aaa3b288-626f-0a72-b690-442c9cb0105d,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,leo.watson@harbourlight.example,Leo Watson,d7602bbb-9231-4ebf-63ee-c792022f2ace,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,arthur.hunter@harbourlight.example,Arthur Hunter,e1ad8d88-9a8f-4b06-41e3-cfcdc5218907,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,ama.nowak@harbourlight.example,Ama Nowak,c2fa92c5-32b2-703f-61c8-0392ecbddd3e,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,megan.robertson@harbourlight.example,Megan Robertson,9f1ea85a-9445-8544-1306-e50fc3c3c14b,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,leah.mensah@harbourlight.example,Leah Mensah,04ddd740-aa20-1add-aafb-4b2b93b290ab,Warehouse,Warehouse Operative,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,noah.watson@harbourlight.example,Noah Watson,301a3880-35e8-0bed-34eb-e22084459460,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ola.walker@harbourlight.example,Ola Walker,06a4f262-c4ca-eb77-da96-8bb728681af2,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,fiona.shaw@harbourlight.example,Fiona Shaw,f6da8c16-a279-76b4-e0e3-dbe8c00f4e54,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,joel.watson@harbourlight.example,Joel Watson,d90999f0-216d-a37c-0522-42866dfbca65,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,tariq.boyd@harbourlight.example,Tariq Boyd,e8b521de-9c05-4296-578b-6619d0efd7da,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,arthur.lindsay@harbourlight.example,Arthur Lindsay,78cc03ad-a40d-cca6-6b18-4c157f499cac,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,zara.shaw@harbourlight.example,Zara Shaw,31621f17-1df8-221a-a108-cf1c0a2c76de,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,morag.hunter@harbourlight.example,Morag Hunter,55175d6f-79b7-82f8-cb90-a3937824effc,Warehouse,Warehouse Operative,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,beth.rossi@harbourlight.example,Beth Rossi,6b5fc1e0-3c05-17d5-ad14-21d4d2f6e4ec,Warehouse,Warehouse Operative,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,hannah.ahmed@harbourlight.example,Hannah Ahmed,0c394222-8e50-3e29-3673-3bafa04ed66e,Warehouse,Warehouse Operative,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.novak@harbourlight.example,Shona Novak,58d6258c-2bbd-f79d-8927-754906220fdc,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ewan.shaw@harbourlight.example,Ewan Shaw,aa396c7a-45e3-ee4d-7591-bdc57dff9848,Warehouse,Warehouse Operative,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,freya.graham@harbourlight.example,Freya Graham,b4458cd1-1911-79f2-2713-9611c1860c2a,Warehouse,Warehouse Operative,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,zara.novak@harbourlight.example,Zara Novak,1bb084ba-d203-eae8-baa3-7bcc36fd5c09,Warehouse,Warehouse Operative,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,ruairidh.patel@harbourlight.example,Ruairidh Patel,dcb95dea-dbf6-270f-ee8e-b78c03dec570,Warehouse,Warehouse Operative,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,lily.wong@harbourlight.example,Lily Wong,86fed1d2-dab1-06b6-1fb3-8c5894370671,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,oscar.owusu@harbourlight.example,Oscar Owusu,cf68bb86-aabc-8ac0-70e6-923e5cfe893d,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ines.clark@harbourlight.example,Ines Clark,31005b5c-814f-ac61-9f54-57acefd3ebe3,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,leo.hunter@harbourlight.example,Leo Hunter,638feacc-8dda-1050-f81c-e653b7433fe1,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,zara.ross@harbourlight.example,Zara Ross,f780d09e-c299-8e50-14a1-6d73ca9e2046,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,mei.boyd@harbourlight.example,Mei Boyd,ad68dcac-7e74-bcbb-b6f2-44472a97d52e,Warehouse,Warehouse Operative,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,kofi.stewart@harbourlight.example,Kofi Stewart,38ffdc55-dd95-180e-709e-364ff0338738,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ola.garcia@harbourlight.example,Ola Garcia,23e798da-c862-c740-6542-17c68fcc25c3,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,oliver.byrne@harbourlight.example,Oliver Byrne,a66cd2c7-6b86-e220-89fd-f9cc3d213886,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,euan.wong@harbourlight.example,Euan Wong,5f0ce319-7afd-b22f-0730-c7a814601cd8,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.thomson@harbourlight.example,Shona Thomson,76dbe32a-4bdf-474f-a0a8-d8345680afa1,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,kirsty.bell@harbourlight.example,Kirsty Bell,86ec4020-424f-4be4-162f-68b8720a7b39,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,owen.simpson@harbourlight.example,Owen Simpson,f033722c-226b-4837-70ec-3f51eff2b8be,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,leah.walker@harbourlight.example,Leah Walker,304eb283-f21c-a410-cbee-3a97fbbefb3c,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,amira.shaw@harbourlight.example,Amira Shaw,6a5f3b0a-6e41-743a-955d-e5af294c8381,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,theo.boyd@harbourlight.example,Theo Boyd,b13a64d5-d45d-71ee-76a5-fd0639a680a3,Warehouse,Warehouse Operative,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,tomasz.hughes@harbourlight.example,Tomasz Hughes,05f548ce-7194-61a4-fc7d-d27421bd9d46,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,fiona.wong@harbourlight.example,Fiona Wong,f44ab8ae-93a8-43b2-aeb3-96b1e0a0b5ca,Warehouse,Warehouse Operative,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,sofia.kennedy@harbourlight.example,Sofia Kennedy,caa44ce6-a4cf-52de-7910-180c4460b453,Sales,Account Manager,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,alfie.hughes@harbourlight.example,Alfie Hughes,e93bdd71-3582-5c75-65ad-4738adc483e7,Sales,Account Manager,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,sophie.nowak@harbourlight.example,Sophie Nowak,740ef354-936c-15a8-6e4e-0902a27fe992,Sales,Account Manager,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,mateo.lindsay@harbourlight.example,Mateo Lindsay,e12a2cbd-7a07-629d-c633-c1a4d4414134,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,priya.morrison@harbourlight.example,Priya Morrison,a28e7547-dc24-5cd6-6ed1-54da48223f4f,Sales,Account Manager,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,aidan.doyle@harbourlight.example,Aidan Doyle,d9fcb5ae-d0e8-170e-a232-c7cdc131a0a7,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,chloe.watson@harbourlight.example,Chloe Watson,5e01700b-6ba2-921a-3a80-a91e8bd5ad0b,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,ewan.watson@harbourlight.example,Ewan Watson,e3e5da6c-ef28-4710-573e-a03030bd3627,Sales,Account Manager,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,morag.kowalski@harbourlight.example,Morag Kowalski,4ffed2cc-3008-d9a0-b36c-647ed6c0716d,Sales,Account Manager,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,mateo.hussain@harbourlight.example,Mateo Hussain,5a386d5b-92db-423e-281c-114ea2b6f116,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,tomasz.patel@harbourlight.example,Tomasz Patel,8302db71-8181-0513-412f-9caf0bb3d813,Sales,Account Manager,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.simpson@harbourlight.example,Shona Simpson,7bfee079-3566-fcc2-a32a-2c553d57b69b,Sales,Account Manager,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,isla.li@harbourlight.example,Isla Li,fd167f88-77e5-38a2-c8c1-cbccc2f17fc0,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,chen.simpson@harbourlight.example,Chen Simpson,713e50d6-821d-6b0f-d7aa-8d93a38004a3,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,alfie.macdonald@harbourlight.example,Alfie MacDonald,cfb72938-0a3e-2a31-1852-2f7b95421eee,Sales,Account Manager,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,liam.walker@harbourlight.example,Liam Walker,1f855237-a6c5-d48d-cd07-462d2d6c2686,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,alfie.ferguson@harbourlight.example,Alfie Ferguson,ddced5a6-f7ce-00fe-4260-dda3d0def465,Sales,Account Manager,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,tomasz.stewart@harbourlight.example,Tomasz Stewart,841df048-9348-015f-5ecb-bfb2a8cb7222,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,elena.wong@harbourlight.example,Elena Wong,62328b96-1605-e27b-1048-0e4be648d39a,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,mateo.walker@harbourlight.example,Mateo Walker,dccacd0f-b589-9beb-3a25-aca04f4917a2,Sales,Account Manager,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,owen.shaw@harbourlight.example,Owen Shaw,91ce5a8e-a751-87be-1bef-c138a84ee0e5,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,samir.scott@harbourlight.example,Samir Scott,c286f594-48de-f323-754e-90ed7fe03660,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,leila.hunter@harbourlight.example,Leila Hunter,98dc0248-2f6f-9966-9caa-6d1827365474,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,theo.ross@harbourlight.example,Theo Ross,fc717ad7-e37d-0f24-38ac-d45c0da0ee10,Sales,Account Manager,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,erin.nowak@harbourlight.example,Erin Nowak,b07049b2-5381-7352-bb18-5693bf172ae4,Sales,Account Manager,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,megan.simpson@harbourlight.example,Megan Simpson,c0d3cd2c-53c5-ff36-02ad-9dbe5390f6f3,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,fiona.hunter@harbourlight.example,Fiona Hunter,5952ee5a-5f6a-adb7-903a-891e3d561010,Sales,Account Manager,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,mia.young@harbourlight.example,Mia Young,67a79525-4c44-241b-18b8-81fcef9ef70e,Sales,Account Manager,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,niamh.hughes@harbourlight.example,Niamh Hughes,d9f01930-d4d3-fc5f-999c-b1d3bd90918e,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,kieran.rossi@harbourlight.example,Kieran Rossi,811e5b98-bcd0-e51a-25da-f605d7c769a2,Sales,Account Manager,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,owen.gray@harbourlight.example,Owen Gray,ad99bdc3-76a6-997c-a0f0-eaea0a2fdaa3,Sales,Account Manager,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,chloe.murray@harbourlight.example,Chloe Murray,10015461-f906-6383-e4a2-ad9c6a49dc93,Sales,Account Manager,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,sofia.reid@harbourlight.example,Sofia Reid,dfaccefb-2ab4-c606-4317-98e05b35e81f,Sales,Account Manager,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,luca.hussain@harbourlight.example,Luca Hussain,cea9ec2d-b2af-4281-b0f6-4bd111076e0f,Customer Service,Customer Service Advisor,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,leah.watson@harbourlight.example,Leah Watson,73527ac5-e9cc-859d-205e-bce4c03744a0,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,grace.morrison@harbourlight.example,Grace Morrison,537fcf41-aa20-815a-1831-9db9e756fec0,Customer Service,Customer Service Advisor,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,priya.silva@harbourlight.example,Priya Silva,59c018ee-2ce0-53f7-465b-1bb0ac100983,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,samir.ross@harbourlight.example,Samir Ross,c9381639-5011-a2b5-080f-f7ee3cdd7fbd,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,kieran.graham@harbourlight.example,Kieran Graham,2f73d4e1-37be-5faf-3265-041524833f7e,Customer Service,Customer Service Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,freya.nowak@harbourlight.example,Freya Nowak,16ff63f2-0c66-3735-fdcb-c13c36a3e0f0,Customer Service,Customer Service Advisor,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,theo.rossi@harbourlight.example,Theo Rossi,b1953f45-8e14-df33-5a84-dfabdd777ffd,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,beth.watson@harbourlight.example,Beth Watson,1d6d2dd7-e510-9f60-1fb4-9bb7b6f5b7a4,Customer Service,Customer Service Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,iain.walker@harbourlight.example,Iain Walker,d895d34f-7026-0fdb-68c9-92a9b8493fd8,Customer Service,Customer Service Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,alfie.boyd@harbourlight.example,Alfie Boyd,629eeb73-2f51-065c-5074-46000e0ffa18,Customer Service,Customer Service Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,hannah.boyd@harbourlight.example,Hannah Boyd,c7b44f44-97bf-5350-bdfa-d85bd5ac94e3,Customer Service,Customer Service Advisor,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,samir.wallace@harbourlight.example,Samir Wallace,066421ca-6167-eef3-94f9-620142f0e97d,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ola.lindsay@harbourlight.example,Ola Lindsay,004d8b6b-2023-543e-33f3-4cbb4717012b,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,luca.patel@harbourlight.example,Luca Patel,76a217e1-9a35-5ec0-9172-d8caa39e899a,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,chloe.graham@harbourlight.example,Chloe Graham,fc6fdeae-a45e-0942-1c0d-8578702bcae4,Customer Service,Customer Service Advisor,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,finley.nowak@harbourlight.example,Finley Nowak,e78e983f-c593-0391-f796-c353b73d993b,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,lily.paterson@harbourlight.example,Lily Paterson,1c9b06c9-c567-e489-7aee-28e59a4af03c,Customer Service,Customer Service Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,arthur.hamilton@harbourlight.example,Arthur Hamilton,dc69201b-c30f-ca1e-dbd2-97cb036b9c50,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,noah.clark@harbourlight.example,Noah Clark,53aae8f8-8e94-3abb-7b37-2b71bf78dcd9,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,jack.paterson@harbourlight.example,Jack Paterson,2b353a1a-2d6b-3e89-4155-08023218cb0b,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,joel.paterson@harbourlight.example,Joel Paterson,5aeaec71-e4e9-2550-8b44-9346e6576c92,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,sophie.mitchell@harbourlight.example,Sophie Mitchell,8f816fe2-b727-43c5-d4fc-9cc76790bdb8,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,marek.begum@harbourlight.example,Marek Begum,3cd37b2f-9965-61ce-437b-16d65756379d,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,theo.simpson@harbourlight.example,Theo Simpson,ce73f5c4-0f2e-b970-1d8b-955e4865463a,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,oscar.reid@harbourlight.example,Oscar Reid,eaef8c7f-8748-3281-9010-deb36c7f7712,Customer Service,Customer Service Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,harry.rossi@harbourlight.example,Harry Rossi,4a229489-5507-a53b-f3a2-13a56adf4eab,Customer Service,Customer Service Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.mensah@harbourlight.example,Shona Mensah,88a32cd1-69ed-1cb6-f135-a091195f99cf,Customer Service,Customer Service Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,mei.byrne@harbourlight.example,Mei Byrne,0cc0fbc1-c5b6-d231-611a-7beddce7c0c1,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,fraser.silva@harbourlight.example,Fraser Silva,ea2dc647-2e75-2ea2-ed9a-77a3a8d27c93,Customer Service,Customer Service Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,ryan.byrne@harbourlight.example,Ryan Byrne,8adb4fda-e32e-85a6-7fc0-cceeda743962,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,imran.graham@harbourlight.example,Imran Graham,5029b9ed-690f-47cc-01ce-05bdf8016e66,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ola.fraser@harbourlight.example,Ola Fraser,3924850b-038a-0750-6ee0-2ac8d5102ec9,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ewan.macdonald@harbourlight.example,Ewan MacDonald,ce660e53-628e-8de7-8cd9-436dee701a64,Customer Service,Customer Service Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,ama.simpson@harbourlight.example,Ama Simpson,98903abf-f3b7-ec8e-7df2-199c8dcb7b0b,Customer Service,Customer Service Advisor,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,iain.begum@harbourlight.example,Iain Begum,1bfe9a1e-5526-d6c2-ce86-39414f90282e,Customer Service,Customer Service Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,freya.mensah@harbourlight.example,Freya Mensah,cb203cf9-71d6-7ed6-1a47-0375c4f59158,Customer Service,Customer Service Advisor,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,priya.clark@harbourlight.example,Priya Clark,3bcdd558-d1eb-2e46-5b67-6b6d77800fe7,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,oscar.clark@harbourlight.example,Oscar Clark,391e9b76-0f1c-a0b8-e014-0ef85a17cf36,Customer Service,Customer Service Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,tomasz.ross@harbourlight.example,Tomasz Ross,ec48671f-6993-320b-5e7a-f49b4d06fd17,Finance,Finance Assistant,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,aidan.mensah@harbourlight.example,Aidan Mensah,03ef1093-5694-e0be-e913-41e6badfcb60,Finance,Finance Assistant,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,freya.murray@harbourlight.example,Freya Murray,d6cd3c0c-02d5-872c-cc58-5fa59cc8c703,Finance,Finance Assistant,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,rosie.fraser@harbourlight.example,Rosie Fraser,48b6a8f9-1c43-df70-0b5c-00be84a6cd24,Finance,Finance Assistant,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,megan.rossi@harbourlight.example,Megan Rossi,9a27a02c-a577-ec4d-343b-32bcc23936ee,Finance,Finance Assistant,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,marek.mitchell@harbourlight.example,Marek Mitchell,acc16e70-1778-42f2-eb0f-b3dcc3241943,Finance,Finance Assistant,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,kirsty.watson@harbourlight.example,Kirsty Watson,4978a162-0551-6e68-c2d7-a69c746b27ba,Finance,Finance Assistant,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ruairidh.wallace@harbourlight.example,Ruairidh Wallace,f44a766e-9d9b-fa33-b17d-5d0369461f9f,Finance,Finance Assistant,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,hannah.wong@harbourlight.example,Hannah Wong,b328a597-3660-4d7d-adb3-b8aa76678f1f,Finance,Finance Assistant,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,hannah.wallace@harbourlight.example,Hannah Wallace,a1148c41-68e6-b38c-eff9-bd1da0d50faf,Finance,Finance Assistant,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,yasmin.shaw@harbourlight.example,Yasmin Shaw,578aab81-2195-3641-e6e7-9857b425a843,Finance,Finance Assistant,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,imran.owusu@harbourlight.example,Imran Owusu,388deea2-1c00-f3e1-75fe-af5738ab74c2,Finance,Finance Assistant,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ravi.macdonald@harbourlight.example,Ravi MacDonald,6577b96b-f134-65fd-33c0-be894860ffd3,Finance,Finance Assistant,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,harry.ross@harbourlight.example,Harry Ross,0db335b4-8261-0839-99ca-6079fbd8b765,Finance,Finance Assistant,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,amira.mitchell@harbourlight.example,Amira Mitchell,c04313c9-538f-aab2-c096-f6bf4a3f4c05,Finance,Finance Assistant,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,tariq.gray@harbourlight.example,Tariq Gray,d8cb6445-f075-6c76-6788-d83bf7b1d72b,Finance,Finance Assistant,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,mateo.scott@harbourlight.example,Mateo Scott,6ab9845e-ea26-cb5e-a35f-230c31df5a98,Finance,Finance Assistant,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ruairidh.quinn@harbourlight.example,Ruairidh Quinn,d0b7d798-fc4a-5427-ad91-8f5f5b206759,Finance,Finance Assistant,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,noah.hunter@harbourlight.example,Noah Hunter,2bdf24fc-ac52-d3ed-6076-a24097ab1158,Finance,Finance Assistant,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,harry.campbell@harbourlight.example,Harry Campbell,35b7c089-4836-8366-8077-73ba562ac7cf,Finance,Finance Assistant,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,noah.byrne@harbourlight.example,Noah Byrne,c40df611-f242-53fa-733f-8714b450c080,Finance,Finance Assistant,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,amelia.walker@harbourlight.example,Amelia Walker,dd6a8c39-ab67-44c2-d19e-5338fd3315af,Finance,Finance Assistant,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,harry.kerr@harbourlight.example,Harry Kerr,4af3155a-adf9-1384-e379-f544ac92b00b,IT,IT Support Analyst,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.anderson@harbourlight.example,Shona Anderson,dd9d7f75-9e44-46b0-87d0-1365431532ee,IT,IT Support Analyst,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,marek.graham@harbourlight.example,Marek Graham,e37718ff-9b29-442b-10c8-7e6e5600ccaa,IT,IT Support Analyst,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,sophie.reid@harbourlight.example,Sophie Reid,038ed4a9-8c34-469a-8c10-4ff3d33adccf,IT,IT Support Analyst,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,amelia.hamilton@harbourlight.example,Amelia Hamilton,329b06f9-e3c4-9c1d-2150-a0032ab35c27,IT,IT Support Analyst,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,mei.kowalski@harbourlight.example,Mei Kowalski,d11539f4-58ee-03ba-c21d-c77d6c25d2fd,IT,IT Support Analyst,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,morag.lindsay@harbourlight.example,Morag Lindsay,1cdeccdb-d699-50ba-3c1f-99cc41da7669,IT,IT Support Analyst,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,ravi.paterson@harbourlight.example,Ravi Paterson,1c6d8d3e-a259-d0ec-e36c-56e894c1e32d,IT,IT Support Analyst,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,ava.ross@harbourlight.example,Ava Ross,b763bd99-e8b2-4820-c54c-26902331d260,IT,IT Support Analyst,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,abbie.kowalski@harbourlight.example,Abbie Kowalski,52da8632-4cb2-d88f-54f1-2acafe5a9075,IT,IT Support Analyst,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,kirsty.macdonald@harbourlight.example,Kirsty MacDonald,fd2cb764-df5b-c1c2-8146-60a52a2cd161,IT,IT Support Analyst,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ravi.begum@harbourlight.example,Ravi Begum,ab5e68b2-9e57-d7b0-eaf9-e3218bab2853,IT,IT Support Analyst,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ivy.murray@harbourlight.example,Ivy Murray,de4c9835-4074-1594-85c1-a2fdac2c6490,IT,IT Support Analyst,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,aidan.lindsay@harbourlight.example,Aidan Lindsay,8f929a34-173f-3eff-af2a-0c49deb85506,IT,IT Support Analyst,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,imran.ferguson@harbourlight.example,Imran Ferguson,184e07ee-5777-1c47-235e-094f2a4e6354,IT,IT Support Analyst,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ama.bell@harbourlight.example,Ama Bell,673e62d6-5421-8a45-8e4d-eaf84967bfc8,IT,IT Support Analyst,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,owen.morrison@harbourlight.example,Owen Morrison,1ca5d595-f4dd-1f22-8ea4-f01ea9fb29f5,IT,IT Support Analyst,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,leah.nowak@harbourlight.example,Leah Nowak,5a9cc0a7-32b3-46b9-f847-318a4604edad,IT,IT Support Analyst,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,finley.owusu@harbourlight.example,Finley Owusu,7f4025ad-551c-35c5-ecd7-420d89c93bd8,HR,HR Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,owen.ahmed@harbourlight.example,Owen Ahmed,c8eba436-ac1a-74b0-4ab8-33ea205d5f54,HR,HR Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,rosie.silva@harbourlight.example,Rosie Silva,3652ae8c-a599-d89b-507d-88607f070226,HR,HR Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,freya.quinn@harbourlight.example,Freya Quinn,7c88bf4a-f3f1-f4fd-79ab-ec393fa9a74e,HR,HR Advisor,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,amelia.murray@harbourlight.example,Amelia Murray,88b8772f-e0ee-0c81-94b6-34e93a8e60a1,HR,HR Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,sophie.duncan@harbourlight.example,Sophie Duncan,4fab2e1b-9004-2c0c-b8cd-7de97da390e7,HR,HR Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,ravi.scott@harbourlight.example,Ravi Scott,1341e378-e5bb-efcb-86d9-be67defd9425,HR,HR Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,shona.nowak@harbourlight.example,Shona Nowak,ddc7ae47-88bc-9fb3-4570-f82fcc035dfe,HR,HR Advisor,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,beth.thomson@harbourlight.example,Beth Thomson,150d2c80-f2a7-cd40-7907-46482efe3418,HR,HR Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,finley.silva@harbourlight.example,Finley Silva,73957582-eb6c-3dba-c41f-332eb42db825,HR,HR Advisor,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,abbie.robertson@harbourlight.example,Abbie Robertson,4d500725-2c94-4da0-9aa3-aee7504eae45,HR,HR Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,erin.hamilton@harbourlight.example,Erin Hamilton,f01bceac-b90f-9d8e-e05a-4fd1501e0d01,HR,HR Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,leah.reid@harbourlight.example,Leah Reid,dd269210-1ce4-cac4-83b1-91c821312479,HR,HR Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ines.wallace@harbourlight.example,Ines Wallace,a2399da5-697c-dd91-f225-e420aa500f61,HR,HR Advisor,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,imran.murray@harbourlight.example,Imran Murray,f4e3b5c9-319b-a237-f606-2ff529a5acf1,HR,HR Advisor,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,noah.owusu@harbourlight.example,Noah Owusu,4191ab59-772a-9da5-0bb5-ef639ef21c67,Executive,Chief Executive,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,jack.bell@harbourlight.example,Jack Bell,048d1bde-b9a2-7d94-f19c-6366c17636fa,Executive,HR Director,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,finley.hughes@harbourlight.example,Finley Hughes,84e2f36c-9e64-dd98-81a3-71215a772845,Executive,Sales Director,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,connor.hughes@harbourlight.example,Connor Hughes,4683ba4a-57a1-bd1a-29b6-2aa91eaf9111,Executive,Chief Executive,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,tariq.byrne@harbourlight.example,Tariq Byrne,e57702d0-def8-af71-43a6-d2e7da96aa9b,Executive,Sales Director,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,leila.owusu@harbourlight.example,Leila Owusu,d8659d02-46a1-96d5-bf13-9a5b9d43a28f,Executive,HR Director,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,leila.nowak@harbourlight.example,Leila Nowak,fe70ae7b-ad46-e47a-895b-589fa882225a,Executive,HR Director,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,tomasz.shaw@harbourlight.example,Tomasz Shaw,447c6e48-eefb-7bb6-4f77-bb5d18fd5161,Executive,HR Director,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,liam.lindsay@harbourlight.example,Liam Lindsay,dfa1a344-ff35-3d21-db88-cc3b4ee5e471,Marketing,Marketing Executive,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,grace.hughes@harbourlight.example,Grace Hughes,4429327c-df0b-a1a5-4a5d-fa4e08ec1c20,Marketing,Marketing Executive,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,ines.li@harbourlight.example,Ines Li,5388220a-afcf-a7df-c2de-074b79fdfaf5,Marketing,Marketing Executive,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,ravi.robertson@harbourlight.example,Ravi Robertson,e20e234a-ce74-896e-3710-d75919232e87,Marketing,Marketing Executive,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,elena.hughes@harbourlight.example,Elena Hughes,d0bd4005-c361-30f4-add6-dafd8836a93c,Marketing,Marketing Executive,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,yasmin.young@harbourlight.example,Yasmin Young,6dec6017-a171-f14d-708f-2c883f0ec973,Marketing,Marketing Executive,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,oscar.young@harbourlight.example,Oscar Young,05635aed-101c-942c-f940-f9ce5335f6be,Marketing,Marketing Executive,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,joel.bell@harbourlight.example,Joel Bell,4b39ab82-4d7a-5c81-4b3c-dfc86fff7133,Marketing,Marketing Executive,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,finley.ahmed@harbourlight.example,Finley Ahmed,a85c131d-b915-4c61-b477-3475e128c7e4,Marketing,Marketing Executive,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,hannah.walker@harbourlight.example,Hannah Walker,bcb77511-bc56-3954-059f-726edea30cc0,Marketing,Marketing Executive,Glasgow,GB,[],True,True,False
+2026-11-30T23:00:00Z,freya.wallace@harbourlight.example,Freya Wallace,92374263-609e-c4fb-27d1-04aae5e80466,Marketing,Marketing Executive,Manchester,GB,[],True,True,False
+2026-11-30T23:00:00Z,theo.kerr@harbourlight.example,Theo Kerr,8754b456-b513-b19c-8d46-849264575747,Marketing,Marketing Executive,London,GB,[],True,True,False
+2026-11-30T23:00:00Z,mr-boardroom-lon@harbourlight.example,Boardroom (London) Teams Room,58192ec2-fc4b-90cb-4111-a7393cae97af,Facilities,Meeting room,London,GB,[],False,True,True

@@ -1,0 +1,65 @@
+// Capstone lab (Corran Freight) - setup script
+// 'KQL for Identity Threat Hunting' by Adam Ward
+// Paste this whole script into your free Azure Data Explorer cluster, select the database
+// 'CorranFreight', and press Run. It takes about two minutes. Safe to run again: it rebuilds every table.
+// Dates move forward in whole weeks so the lab always ends within the last seven days.
+
+.execute database script <|
+.set-or-replace SigninLogs <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, UserPrincipalName:string, UserDisplayName:string, UserId:string, AppDisplayName:string, AppId:string, ResourceDisplayName:string, IPAddress:string, Location:string, LocationDetails:dynamic, AutonomousSystemNumber:string, ResultType:string, ResultDescription:string, Status:dynamic, AuthenticationRequirement:string, AuthenticationDetails:string, AuthenticationProtocol:string, OriginalTransferMethod:string, ClientAppUsed:string, UserAgent:string, DeviceDetail:dynamic, IsInteractive:bool, IncomingTokenType:string, SessionId:string, UniqueTokenIdentifier:string, CorrelationId:string, ConditionalAccessStatus:string, RiskLevelDuringSignIn:string, RiskState:string, NetworkLocationDetails:string, TokenIssuerType:string)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/capstone/SigninLogs.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift
+
+.set-or-replace AADNonInteractiveUserSignInLogs <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, UserPrincipalName:string, UserDisplayName:string, UserId:string, AppDisplayName:string, AppId:string, ResourceDisplayName:string, IPAddress:string, Location:string, LocationDetails:string, AutonomousSystemNumber:string, ResultType:string, ResultDescription:string, Status:string, AuthenticationRequirement:string, AuthenticationDetails:string, AuthenticationProtocol:string, OriginalTransferMethod:string, ClientAppUsed:string, UserAgent:string, DeviceDetail:string, IsInteractive:bool, IncomingTokenType:string, SessionId:string, UniqueTokenIdentifier:string, CorrelationId:string, ConditionalAccessStatus:string, RiskLevelDuringSignIn:string, RiskState:string, NetworkLocationDetails:string, TokenIssuerType:string)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/capstone/AADNonInteractiveUserSignInLogs-part1.csv", h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/capstone/AADNonInteractiveUserSignInLogs-part2.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift
+
+.set-or-replace AADServicePrincipalSignInLogs <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, ServicePrincipalId:string, ServicePrincipalName:string, AppId:string, ServicePrincipalCredentialKeyId:string, ClientCredentialType:string, IPAddress:string, Location:string, LocationDetails:dynamic, AutonomousSystemNumber:string, ResourceDisplayName:string, ResultType:string, ResultDescription:string, UniqueTokenIdentifier:string, CorrelationId:string, ConditionalAccessStatus:string)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/capstone/AADServicePrincipalSignInLogs.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift
+
+.set-or-replace AuditLogs <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, OperationName:string, ActivityDisplayName:string, Category:string, LoggedByService:string, Result:string, ResultReason:string, InitiatedBy:dynamic, TargetResources:dynamic, AdditionalDetails:dynamic, CorrelationId:string, Id:string)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/capstone/AuditLogs.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift
+
+.set-or-replace MicrosoftGraphActivityLogs <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, RequestId:string, RequestMethod:string, RequestUri:string, ResponseStatusCode:int, ResponseSizeBytes:long, DurationMs:int, AppId:string, ServicePrincipalId:string, UserId:string, IPAddress:string, Location:string, UserAgent:string, Roles:string, Scopes:string, SignInActivityId:string, ClientAuthMethod:int, TokenIssuedAt:datetime, ApiVersion:string)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/capstone/MicrosoftGraphActivityLogs.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift, TokenIssuedAt = TokenIssuedAt + LabShift
+
+.set-or-replace OfficeActivity <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, Operation:string, OfficeWorkload:string, UserId:string, ClientIP:string, Parameters:string, OfficeObjectId:string, SessionId:string, ResultStatus:string)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/capstone/OfficeActivity.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift
+
+.set-or-replace IdentityInfo <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, AccountUPN:string, AccountDisplayName:string, AccountObjectId:string, Department:string, JobTitle:string, City:string, Country:string, AssignedRoles:dynamic, IsMFARegistered:bool, IsAccountEnabled:bool, IsServiceAccount:bool)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/capstone/IdentityInfo.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift
+
+.set-or-replace AADUserRiskEvents <|
+let LabShift = 7d * toint((startofday(now()) - datetime(2026-12-01)) / 7d);
+externaldata(TimeGenerated:datetime, UserPrincipalName:string, UserId:string, RiskEventType:string, RiskLevel:string, RiskState:string, RiskDetail:string, DetectionTimingType:string, IpAddress:string, Location:dynamic, Source:string, TokenIssuerType:string, CorrelationId:string)
+[h@"https://raw.githubusercontent.com/soufnow/harbourlight-identity-lab/main/capstone/AADUserRiskEvents.csv"]
+with (format="csv", ignoreFirstRecord=true)
+| extend TimeGenerated = TimeGenerated + LabShift
+
+// When it finishes, run this to check: you should see the row counts printed in the book.
+// union withsource=Table * | where isnotnull(TimeGenerated) | summarize Rows = count() by Table | sort by Table asc
