@@ -71,7 +71,7 @@ with (format="csv", ignoreFirstRecord=true)
 .set-or-replace Answers <|
 datatable(DrillId:string, AnswerHash:string)
 [
-"1.1", "061567505f2f416fa6b262a335378092acc7e15cbeee17660549cb8225eebb62",
+"1.1", "3a6fcb1f245b4055fd34d58caf6ca2788def21783665a8f5f6731bc26ce760e0",
 "1.2", "92a6a32f99def322d70ea1167a99c6859ab4e8bbc593b997ec5994d244a82475",
 "1.3", "365c74daf6f0fcc1b295562aa07af8bb7e54b488bf7299a186d9e8a620f299b2",
 "2.1", "2a3b858f52f7682689e5a2d201d861682f52cab93f7b67c75ff1d9648f79ceb3",
@@ -86,7 +86,27 @@ datatable(DrillId:string, AnswerHash:string)
 "4.2", "03413f0afded6fe69a7a39f879f558c244db312d4eca93c93eb92eb3e127348d",
 "4.3", "40e6d2ce6a68b4e1d49b5553a02985535bb6d3a5cea65a2704a46849cb5cb727",
 "4.4", "a46e37632fa6ca51a13fe39a567b3c23b28c2f47d8af6be9bd63e030e214ba38",
-"4.5", "e299172b0d2297057a8a091c197f013744ac576bf54536b368399f55306f89fc"
+"4.5", "e299172b0d2297057a8a091c197f013744ac576bf54536b368399f55306f89fc",
+"5.1", "36ebe205bcdfc499a25e6923f4450fa8d48196ceb4fa0ce077d9d8ec4a36926d",
+"5.2", "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683",
+"5.3", "0b918943df0962bc7a1824c0555a389347b4febdc7cf9d1254406d80ce44e3f9",
+"5.4", "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+"5.5", "6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443",
+"6.1", "4523540f1504cd17100c4835e85b7eefd49911580f8efff0599a8f283be6b9e3",
+"6.2", "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+"6.3", "aea92132c4cbeb263e6ac2bf6c183b5d81737f179f21efdc5863739672f0f470",
+"6.4", "d4b9aead1dd10a596542d1d8211a5021b9c3e894751d019ac64b15a55b9b69ba",
+"6.5", "d029fa3a95e174a19934857f535eb9427d967218a36ea014b70ad704bc6c8d1c",
+"7.1", "e3d6c4d4599e00882384ca981ee287ed961fa5f3828e2adb5e9ea890ab0d0525",
+"7.2", "620c9c332101a5bae955c66ae72268fbcd3972766179522c8deede6a249addb7",
+"7.3", "aea92132c4cbeb263e6ac2bf6c183b5d81737f179f21efdc5863739672f0f470",
+"7.4", "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61",
+"7.5", "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918",
+"8.1", "8f7fa7a053aa65f219f3c961e0e8c14ff78df9140cfc00d0e8661f43e5af986e",
+"8.2", "59e19706d51d39f66711c2653cd7eb1291c94d9b55eb14bda74ce4dc636d015a",
+"8.3", "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+"8.4", "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
+"8.5", "33512007840ced1bb0aab68f47cb5f702abd494a15f26bcbe26a1e47af03d841"
 ]
 
 .create-merge table Progress (DrillId:string, Result:string, CheckedAt:datetime)
@@ -107,4 +127,4 @@ Progress
 }
 
 // When it finishes, run this to check: you should see the row counts printed in the book.
-// union withsource=Table * | where isnotnull(TimeGenerated) | summarize Rows = count() by Table | sort by Table asc
+// union withsource=TableName * | where isnotnull(TimeGenerated) | summarize Rows = count() by TableName | sort by TableName asc

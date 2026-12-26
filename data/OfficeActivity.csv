@@ -202,7 +202,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-02T14:10:00Z,FileAccessed,SharePoint,mia.young@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Invoices-59.xlsx,,Succeeded
 2026-11-02T14:12:00Z,FileUploaded,SharePoint,amelia.nowak@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Rota-25.xlsx,,Succeeded
 2026-11-02T14:15:00Z,FileUploaded,SharePoint,rory.hughes@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Plan-56.xlsx,,Succeeded
-2026-11-02T14:16:00Z,New-InboxRule,Exchange,harry.kerr@harbourlight.example,192.0.2.70,"[{""Name"":""Name"",""Value"":""From manager""},{""Name"":""From"",""Value"":""news@supplier.example""},{""Name"":""MoveToFolder"",""Value"":""Updates""},{""Name"":""StopProcessingRules"",""Value"":""False""}]",,,Succeeded
+2026-11-02T14:16:00Z,New-InboxRule,Exchange,harry.kerr@harbourlight.example,192.0.2.70,"[{""Name"":""Name"",""Value"":""From manager""},{""Name"":""From"",""Value"":""teamlead@harbourlight.example""},{""Name"":""MoveToFolder"",""Value"":""Updates""},{""Name"":""StopProcessingRules"",""Value"":""False""}]",,,Succeeded
 2026-11-02T14:20:00Z,FileAccessed,SharePoint,freya.mensah@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Notes-58.xlsx,,Succeeded
 2026-11-02T14:22:00Z,FileUploaded,SharePoint,zara.ross@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Invoices-49.xlsx,,Succeeded
 2026-11-02T14:22:00Z,FileUploaded,SharePoint,lily.paterson@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Plan-37.xlsx,,Succeeded
@@ -858,7 +858,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-04T15:59:00Z,FileAccessed,SharePoint,liam.walker@harbourlight.example,198.51.100.90,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Rota-20.xlsx,,Succeeded
 2026-11-04T16:01:00Z,FileAccessed,SharePoint,kirsty.macdonald@harbourlight.example,198.51.100.199,[],https://harbourlight.sharepoint.example/sites/IT/Shared Documents/Invoices-15.xlsx,,Succeeded
 2026-11-04T16:12:00Z,FileAccessed,SharePoint,amelia.paterson@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Rota-29.xlsx,,Succeeded
-2026-11-04T16:12:00Z,New-InboxRule,Exchange,ravi.paterson@harbourlight.example,192.0.2.40,"[{""Name"":""Name"",""Value"":""Newsletters""},{""Name"":""From"",""Value"":""teamlead@harbourlight.example""},{""Name"":""MoveToFolder"",""Value"":""Updates""},{""Name"":""StopProcessingRules"",""Value"":""False""}]",,,Succeeded
+2026-11-04T16:12:00Z,New-InboxRule,Exchange,ravi.paterson@harbourlight.example,192.0.2.40,"[{""Name"":""Name"",""Value"":""Newsletters""},{""Name"":""From"",""Value"":""news@supplier.example""},{""Name"":""MoveToFolder"",""Value"":""Updates""},{""Name"":""StopProcessingRules"",""Value"":""False""}]",,,Succeeded
 2026-11-04T16:16:00Z,FileModified,SharePoint,ama.bell@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/IT/Shared Documents/Report-11.xlsx,,Succeeded
 2026-11-04T16:17:00Z,FileModified,SharePoint,kofi.stewart@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Rota-10.xlsx,,Succeeded
 2026-11-04T16:18:00Z,FileAccessed,SharePoint,mia.stewart@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Report-20.xlsx,,Succeeded
@@ -2490,7 +2490,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-12T10:27:00Z,FileModified,SharePoint,amelia.murray@harbourlight.example,198.51.100.46,[],https://harbourlight.sharepoint.example/sites/HR/Shared Documents/Rota-56.xlsx,,Succeeded
 2026-11-12T10:27:00Z,FileModified,SharePoint,noah.watson@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Invoices-57.xlsx,,Succeeded
 2026-11-12T10:29:00Z,FileUploaded,SharePoint,shona.doyle@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Notes-18.xlsx,,Succeeded
-2026-11-12T10:30:00Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
+2026-11-12T10:30:44Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
 2026-11-12T10:31:00Z,FileModified,SharePoint,mateo.lindsay@harbourlight.example,198.51.100.44,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Plan-50.xlsx,,Succeeded
 2026-11-12T10:34:00Z,FileDownloaded,SharePoint,arthur.reid@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Report-31.xlsx,,Succeeded
 2026-11-12T10:34:00Z,FileDownloaded,SharePoint,oscar.paterson@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Report-31.xlsx,,Succeeded
@@ -2522,7 +2522,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-12T11:16:00Z,FileUploaded,SharePoint,zara.novak@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Plan-3.xlsx,,Succeeded
 2026-11-12T11:18:00Z,FileAccessed,SharePoint,iain.morrison@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Plan-10.xlsx,,Succeeded
 2026-11-12T11:21:00Z,FileDownloaded,SharePoint,iain.begum@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Invoices-33.xlsx,,Succeeded
-2026-11-12T11:24:00Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.27,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
+2026-11-12T11:24:58Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
 2026-11-12T11:25:00Z,FileUploaded,SharePoint,mateo.walker@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Report-15.xlsx,,Succeeded
 2026-11-12T11:28:00Z,FileUploaded,SharePoint,alfie.macdonald@harbourlight.example,198.51.100.53,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Notes-30.xlsx,,Succeeded
 2026-11-12T11:29:00Z,FileModified,SharePoint,hannah.wallace@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Finance/Shared Documents/Rota-34.xlsx,,Succeeded
@@ -2864,7 +2864,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-13T12:49:00Z,FileModified,SharePoint,oscar.young@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Marketing/Shared Documents/Plan-25.xlsx,,Succeeded
 2026-11-13T12:54:00Z,FileModified,SharePoint,mia.young@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Rota-41.xlsx,,Succeeded
 2026-11-13T12:57:00Z,FileDownloaded,SharePoint,ines.wallace@harbourlight.example,198.51.100.180,[],https://harbourlight.sharepoint.example/sites/HR/Shared Documents/Notes-9.xlsx,,Succeeded
-2026-11-13T12:58:00Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
+2026-11-13T12:58:36Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.27,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
 2026-11-13T12:59:00Z,FileModified,SharePoint,oscar.young@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Marketing/Shared Documents/Rota-46.xlsx,,Succeeded
 2026-11-13T13:06:00Z,FileModified,SharePoint,sophie.reid@harbourlight.example,198.51.100.139,[],https://harbourlight.sharepoint.example/sites/IT/Shared Documents/Plan-38.xlsx,,Succeeded
 2026-11-13T13:12:00Z,FileAccessed,SharePoint,kofi.anderson@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Notes-58.xlsx,,Succeeded
@@ -2880,7 +2880,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-13T13:33:00Z,FileAccessed,SharePoint,ivy.murray@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/IT/Shared Documents/Plan-21.xlsx,,Succeeded
 2026-11-13T13:34:00Z,FileUploaded,SharePoint,ewan.bell@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Report-43.xlsx,,Succeeded
 2026-11-13T13:43:00Z,FileUploaded,SharePoint,theo.boyd@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Rota-48.xlsx,,Succeeded
-2026-11-13T13:43:00Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.27,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
+2026-11-13T13:43:08Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.27,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
 2026-11-13T13:45:00Z,FileDownloaded,SharePoint,ewan.macdonald@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Plan-55.xlsx,,Succeeded
 2026-11-13T13:45:00Z,FileModified,SharePoint,ola.lindsay@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Report-1.xlsx,,Succeeded
 2026-11-13T13:45:00Z,FileDownloaded,SharePoint,luca.hussain@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Report-45.xlsx,,Succeeded
@@ -3010,10 +3010,10 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-13T17:58:00Z,FileModified,SharePoint,joel.bell@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Marketing/Shared Documents/Report-16.xlsx,,Succeeded
 2026-11-13T17:59:00Z,FileUploaded,SharePoint,ewan.bell@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Notes-13.xlsx,,Succeeded
 2026-11-13T17:59:00Z,FileModified,SharePoint,sophie.paterson@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Report-23.xlsx,,Succeeded
-2026-11-14T14:11:00Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
-2026-11-14T15:23:00Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.27,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
-2026-11-15T10:35:00Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
-2026-11-15T11:36:00Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.27,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
+2026-11-14T14:11:58Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
+2026-11-14T15:23:47Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
+2026-11-15T10:35:11Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.27,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
+2026-11-15T11:36:52Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.27,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
 2026-11-16T08:01:00Z,FileAccessed,SharePoint,hannah.wong@harbourlight.example,198.51.100.107,[],https://harbourlight.sharepoint.example/sites/Finance/Shared Documents/Rota-52.xlsx,,Succeeded
 2026-11-16T08:02:00Z,FileUploaded,SharePoint,marek.begum@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Plan-21.xlsx,,Succeeded
 2026-11-16T08:05:00Z,FileAccessed,SharePoint,sofia.kennedy@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Plan-19.xlsx,,Succeeded
@@ -3160,7 +3160,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-16T12:28:00Z,FileUploaded,SharePoint,rosie.silva@harbourlight.example,198.51.100.171,[],https://harbourlight.sharepoint.example/sites/HR/Shared Documents/Invoices-51.xlsx,,Succeeded
 2026-11-16T12:33:00Z,FileAccessed,SharePoint,owen.morrison@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/IT/Shared Documents/Report-12.xlsx,,Succeeded
 2026-11-16T12:33:00Z,FileAccessed,SharePoint,kofi.stewart@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Invoices-34.xlsx,,Succeeded
-2026-11-16T12:35:00Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
+2026-11-16T12:35:54Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
 2026-11-16T12:37:00Z,FileModified,SharePoint,abbie.quinn@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Notes-29.xlsx,,Succeeded
 2026-11-16T12:38:00Z,FileModified,SharePoint,kieran.rossi@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Plan-6.xlsx,,Succeeded
 2026-11-16T12:38:00Z,FileUploaded,SharePoint,megan.hamilton@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Notes-31.xlsx,,Succeeded
@@ -3180,7 +3180,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-16T12:55:00Z,FileAccessed,SharePoint,marek.graham@harbourlight.example,198.51.100.102,[],https://harbourlight.sharepoint.example/sites/IT/Shared Documents/Rota-5.xlsx,,Succeeded
 2026-11-16T12:59:00Z,FileAccessed,SharePoint,hannah.wong@harbourlight.example,198.51.100.107,[],https://harbourlight.sharepoint.example/sites/Finance/Shared Documents/Notes-8.xlsx,,Succeeded
 2026-11-16T12:59:00Z,FileAccessed,SharePoint,connor.hughes@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Executive/Shared Documents/Notes-20.xlsx,,Succeeded
-2026-11-16T13:00:00Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.27,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
+2026-11-16T13:00:31Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
 2026-11-16T13:07:00Z,FileModified,SharePoint,leah.boyd@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Rota-59.xlsx,,Succeeded
 2026-11-16T13:07:00Z,FileAccessed,SharePoint,ama.young@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Notes-8.xlsx,,Succeeded
 2026-11-16T13:09:00Z,FileModified,SharePoint,liam.watson@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Plan-2.xlsx,,Succeeded
@@ -3207,7 +3207,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-16T13:48:00Z,FileAccessed,SharePoint,ravi.watson@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Notes-1.xlsx,,Succeeded
 2026-11-16T13:50:00Z,FileModified,SharePoint,mia.stewart@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Report-43.xlsx,,Succeeded
 2026-11-16T13:55:00Z,FileAccessed,SharePoint,kofi.stewart@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Rota-11.xlsx,,Succeeded
-2026-11-16T13:58:00Z,FileAccessed,SharePoint,megan.ross@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Notes-50.xlsx,,Succeeded
+2026-11-16T13:58:00Z,FileAccessed,SharePoint,megan.ross@harbourlight.example,203.0.113.150,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Notes-50.xlsx,,Succeeded
 2026-11-16T14:00:00Z,FileUploaded,SharePoint,noah.owusu@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Executive/Shared Documents/Plan-59.xlsx,,Succeeded
 2026-11-16T14:01:00Z,FileAccessed,SharePoint,grace.morrison@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Rota-26.xlsx,,Succeeded
 2026-11-16T14:01:00Z,FileModified,SharePoint,freya.nowak@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Report-21.xlsx,,Succeeded
@@ -3244,7 +3244,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-16T15:16:00Z,FileModified,SharePoint,leila.morrison@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Rota-47.xlsx,,Succeeded
 2026-11-16T15:19:00Z,FileAccessed,SharePoint,owen.ahmed@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/HR/Shared Documents/Report-11.xlsx,,Succeeded
 2026-11-16T15:24:00Z,FileModified,SharePoint,liam.watson@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Notes-26.xlsx,,Succeeded
-2026-11-16T15:25:00Z,FileModified,SharePoint,megan.ross@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Plan-17.xlsx,,Succeeded
+2026-11-16T15:25:00Z,FileModified,SharePoint,megan.ross@harbourlight.example,203.0.113.150,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Plan-17.xlsx,,Succeeded
 2026-11-16T15:29:00Z,FileAccessed,SharePoint,marek.mitchell@harbourlight.example,198.51.100.195,[],https://harbourlight.sharepoint.example/sites/Finance/Shared Documents/Invoices-6.xlsx,,Succeeded
 2026-11-16T15:29:00Z,FileUploaded,SharePoint,ama.li@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Notes-4.xlsx,,Succeeded
 2026-11-16T15:29:00Z,FileAccessed,SharePoint,marek.graham@harbourlight.example,198.51.100.102,[],https://harbourlight.sharepoint.example/sites/IT/Shared Documents/Rota-3.xlsx,,Succeeded
@@ -3259,10 +3259,10 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-16T15:45:00Z,FileAccessed,SharePoint,ewan.watson@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Notes-20.xlsx,,Succeeded
 2026-11-16T15:46:00Z,FileUploaded,SharePoint,ama.li@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Plan-20.xlsx,,Succeeded
 2026-11-16T15:46:00Z,FileModified,SharePoint,kirsty.ferguson@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Rota-43.xlsx,,Succeeded
-2026-11-16T15:48:00Z,FileAccessed,SharePoint,megan.ross@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Report-46.xlsx,,Succeeded
+2026-11-16T15:48:00Z,FileAccessed,SharePoint,megan.ross@harbourlight.example,203.0.113.150,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Report-46.xlsx,,Succeeded
 2026-11-16T15:49:00Z,FileDownloaded,SharePoint,owen.shaw@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Report-26.xlsx,,Succeeded
 2026-11-16T15:49:00Z,FileModified,SharePoint,euan.wong@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Invoices-60.xlsx,,Succeeded
-2026-11-16T15:51:00Z,FileModified,SharePoint,megan.ross@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Invoices-26.xlsx,,Succeeded
+2026-11-16T15:51:00Z,FileModified,SharePoint,megan.ross@harbourlight.example,203.0.113.150,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Invoices-26.xlsx,,Succeeded
 2026-11-16T15:51:00Z,FileAccessed,SharePoint,alfie.boyd@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Report-25.xlsx,,Succeeded
 2026-11-16T15:52:00Z,FileUploaded,SharePoint,kofi.anderson@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Rota-41.xlsx,,Succeeded
 2026-11-16T15:52:00Z,FileAccessed,SharePoint,finley.hughes@harbourlight.example,198.51.100.129,[],https://harbourlight.sharepoint.example/sites/Executive/Shared Documents/Report-47.xlsx,,Succeeded
@@ -3538,7 +3538,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-17T14:22:00Z,FileUploaded,SharePoint,ama.reid@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Rota-23.xlsx,,Succeeded
 2026-11-17T14:24:00Z,FileModified,SharePoint,marek.silva@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Notes-34.xlsx,,Succeeded
 2026-11-17T14:26:00Z,FileAccessed,SharePoint,freya.murray@harbourlight.example,198.51.100.84,[],https://harbourlight.sharepoint.example/sites/Finance/Shared Documents/Report-38.xlsx,,Succeeded
-2026-11-17T14:28:00Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
+2026-11-17T14:28:24Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.27,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
 2026-11-17T14:32:00Z,FileAccessed,SharePoint,freya.graham@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Rota-39.xlsx,,Succeeded
 2026-11-17T14:33:00Z,FileUploaded,SharePoint,priya.byrne@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Invoices-49.xlsx,,Succeeded
 2026-11-17T14:34:00Z,FileUploaded,SharePoint,priya.byrne@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Rota-5.xlsx,,Succeeded
@@ -3580,7 +3580,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-17T15:32:00Z,FileUploaded,SharePoint,luca.hussain@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Plan-37.xlsx,,Succeeded
 2026-11-17T15:33:00Z,FileDownloaded,SharePoint,megan.anderson@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Invoices-23.xlsx,,Succeeded
 2026-11-17T15:34:00Z,FileAccessed,SharePoint,sophie.stewart@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Report-9.xlsx,,Succeeded
-2026-11-17T15:35:00Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.27,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
+2026-11-17T15:35:02Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.27,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
 2026-11-17T15:41:00Z,FileAccessed,SharePoint,ama.simpson@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Invoices-57.xlsx,,Succeeded
 2026-11-17T15:42:00Z,FileUploaded,SharePoint,aidan.doyle@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Invoices-46.xlsx,,Succeeded
 2026-11-17T15:47:00Z,FileDownloaded,SharePoint,aidan.doyle@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Report-58.xlsx,,Succeeded
@@ -3733,7 +3733,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-18T10:29:00Z,FileAccessed,SharePoint,oliver.mensah@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Report-34.xlsx,,Succeeded
 2026-11-18T10:29:00Z,FileAccessed,SharePoint,fiona.watson@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Invoices-11.xlsx,,Succeeded
 2026-11-18T10:36:00Z,FileAccessed,SharePoint,ravi.watson@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Rota-42.xlsx,,Succeeded
-2026-11-18T10:37:00Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
+2026-11-18T10:37:29Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
 2026-11-18T10:39:00Z,FileModified,SharePoint,declan.li@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Plan-58.xlsx,,Succeeded
 2026-11-18T10:40:00Z,FileAccessed,SharePoint,leah.walker@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Notes-48.xlsx,,Succeeded
 2026-11-18T10:42:00Z,FileAccessed,SharePoint,aidan.reid@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Rota-52.xlsx,,Succeeded
@@ -3744,7 +3744,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-18T10:48:00Z,FileUploaded,SharePoint,isla.li@harbourlight.example,198.51.100.178,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Rota-6.xlsx,,Succeeded
 2026-11-18T10:53:00Z,FileAccessed,SharePoint,grace.morrison@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Plan-27.xlsx,,Succeeded
 2026-11-18T10:55:00Z,FileModified,SharePoint,rory.walker@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Rota-9.xlsx,,Succeeded
-2026-11-18T10:55:00Z,New-InboxRule,Exchange,arthur.reid@harbourlight.example,192.0.2.40,"[{""Name"":""Name"",""Value"":""Newsletters""},{""Name"":""From"",""Value"":""teamlead@harbourlight.example""},{""Name"":""MoveToFolder"",""Value"":""Updates""},{""Name"":""StopProcessingRules"",""Value"":""False""}]",,,Succeeded
+2026-11-18T10:55:00Z,New-InboxRule,Exchange,arthur.reid@harbourlight.example,192.0.2.40,"[{""Name"":""Name"",""Value"":""Newsletters""},{""Name"":""From"",""Value"":""news@supplier.example""},{""Name"":""MoveToFolder"",""Value"":""Updates""},{""Name"":""StopProcessingRules"",""Value"":""False""}]",,,Succeeded
 2026-11-18T11:01:00Z,FileAccessed,SharePoint,abbie.kowalski@harbourlight.example,198.51.100.162,[],https://harbourlight.sharepoint.example/sites/IT/Shared Documents/Invoices-20.xlsx,,Succeeded
 2026-11-18T11:03:00Z,FileModified,SharePoint,mei.byrne@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Plan-39.xlsx,,Succeeded
 2026-11-18T11:04:00Z,FileDownloaded,SharePoint,tariq.walker@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Plan-47.xlsx,,Succeeded
@@ -3752,7 +3752,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-18T11:07:00Z,FileModified,SharePoint,theo.ross@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Invoices-38.xlsx,,Succeeded
 2026-11-18T11:07:00Z,FileDownloaded,SharePoint,megan.rossi@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/Finance/Shared Documents/Plan-11.xlsx,,Succeeded
 2026-11-18T11:08:00Z,FileUploaded,SharePoint,marek.graham@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/IT/Shared Documents/Invoices-53.xlsx,,Succeeded
-2026-11-18T11:08:00Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.27,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
+2026-11-18T11:08:12Z,MailItemsAccessed,Exchange,fiona.kerr@harbourlight.example,203.0.113.28,[],,a29baaa3-6d65-6a74-c619-ad4e63fa2ba9,Succeeded
 2026-11-18T11:11:00Z,FileAccessed,SharePoint,luca.hussain@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Notes-12.xlsx,,Succeeded
 2026-11-18T11:13:00Z,FileAccessed,SharePoint,fiona.watson@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/Operations/Shared Documents/Report-4.xlsx,,Succeeded
 2026-11-18T11:17:00Z,FileModified,SharePoint,ryan.byrne@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Report-11.xlsx,,Succeeded
@@ -4125,7 +4125,7 @@ TimeGenerated,Operation,OfficeWorkload,UserId,ClientIP,Parameters,OfficeObjectId
 2026-11-19T13:50:00Z,FileUploaded,SharePoint,oscar.clark@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/CustomerService/Shared Documents/Notes-39.xlsx,,Succeeded
 2026-11-19T13:58:00Z,FileAccessed,SharePoint,ines.wallace@harbourlight.example,192.0.2.40,[],https://harbourlight.sharepoint.example/sites/HR/Shared Documents/Report-40.xlsx,,Succeeded
 2026-11-19T14:01:00Z,FileDownloaded,SharePoint,imran.murray@harbourlight.example,192.0.2.10,[],https://harbourlight.sharepoint.example/sites/HR/Shared Documents/Rota-4.xlsx,,Succeeded
-2026-11-19T14:02:00Z,New-InboxRule,Exchange,rory.garcia@harbourlight.example,192.0.2.40,"[{""Name"":""Name"",""Value"":""From manager""},{""Name"":""From"",""Value"":""news@supplier.example""},{""Name"":""MoveToFolder"",""Value"":""Updates""},{""Name"":""StopProcessingRules"",""Value"":""False""}]",,,Succeeded
+2026-11-19T14:02:00Z,New-InboxRule,Exchange,rory.garcia@harbourlight.example,192.0.2.40,"[{""Name"":""Name"",""Value"":""From manager""},{""Name"":""From"",""Value"":""teamlead@harbourlight.example""},{""Name"":""MoveToFolder"",""Value"":""Updates""},{""Name"":""StopProcessingRules"",""Value"":""False""}]",,,Succeeded
 2026-11-19T14:05:00Z,FileDownloaded,SharePoint,freya.murray@harbourlight.example,198.51.100.84,[],https://harbourlight.sharepoint.example/sites/Finance/Shared Documents/Invoices-53.xlsx,,Succeeded
 2026-11-19T14:05:00Z,FileModified,SharePoint,oscar.paterson@harbourlight.example,192.0.2.70,[],https://harbourlight.sharepoint.example/sites/Warehouse/Shared Documents/Invoices-17.xlsx,,Succeeded
 2026-11-19T14:06:00Z,FileAccessed,SharePoint,elena.wong@harbourlight.example,198.51.100.2,[],https://harbourlight.sharepoint.example/sites/Sales/Shared Documents/Invoices-25.xlsx,,Succeeded
