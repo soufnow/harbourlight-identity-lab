@@ -38,14 +38,14 @@ The capstone (Chapter 19) uses its own database, `CorranFreight`, and the script
 | Table | Rows |
 |---|---|
 | SigninLogs | 6,884 |
-| AADNonInteractiveUserSignInLogs | 33,803 |
+| AADNonInteractiveUserSignInLogs | 33,900 |
 | AADServicePrincipalSignInLogs | 2,415 |
 | AuditLogs | 379 |
 | MicrosoftGraphActivityLogs | 10,270 |
 | OfficeActivity | 6,411 |
 | IdentityInfo | 286 |
-| AADUserRiskEvents | 6 |
-| SecurityAlert | 26 |
+| AADUserRiskEvents | 7 |
+| SecurityAlert | 32 |
 
 ## Dates
 
