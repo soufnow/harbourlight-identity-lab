@@ -62,4 +62,4 @@ with (format="csv", ignoreFirstRecord=true)
 | extend TimeGenerated = TimeGenerated + LabShift
 
 // When it finishes, run this to check: you should see the row counts printed in the book.
-// union withsource=Table * | where isnotnull(TimeGenerated) | summarize Rows = count() by Table | sort by Table asc
+// union withsource=TableName * | where isnotnull(TimeGenerated) | summarize Rows = count() by TableName | sort by TableName asc
